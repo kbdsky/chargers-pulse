@@ -1,0 +1,3048 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ LA Chargers 종합 뉴스 인텔리전스 주간 리포트 - LA Chargers News Briefing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;600;700;800&family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --powder-blue: #0080C6;
+            --powder-blue-light: #38b6ff;
+            --powder-blue-glow: rgba(0, 128, 198, 0.25);
+            --sunshine-gold: #FFC20E;
+            --navy-deep: #07101E;
+            --navy-surface: #0C1E38;
+            --navy-card: #132A4D;
+            --navy-card-hover: #183560;
+            --navy-border: #1E3E6B;
+            --text-main: #F1F5F9;
+            --text-muted: #94A3B8;
+            --text-dark: #07101E;
+            --red-alert: #EF4444;
+            --green-success: #10B981;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--navy-deep);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding-bottom: 60px;
+        }
+
+        /* Top Header */
+        header {
+            background: linear-gradient(135deg, #0C2340 0%, #004D7A 60%, #0080C6 100%);
+            border-bottom: 3px solid var(--sunshine-gold);
+            padding: 36px 20px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        .header-content { max-width: 1150px; margin: 0 auto; }
+
+        .bolt-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--sunshine-gold);
+            color: var(--navy-deep);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 0.85rem;
+            letter-spacing: 1.5px;
+            padding: 5px 16px;
+            border-radius: 9999px;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 12px rgba(255, 194, 14, 0.3);
+        }
+
+        h1 {
+            font-family: 'Montserrat', 'Pretendard', sans-serif;
+            font-size: 2.3rem;
+            font-weight: 900;
+            color: #FFFFFF;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+        }
+
+        h1 span { color: var(--sunshine-gold); }
+
+        .header-meta {
+            color: #E2E8F0;
+            font-size: 0.92rem;
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+
+        .container { max-width: 1150px; margin: 0 auto; padding: 0 20px; }
+
+        /* Executive Briefing Banner */
+        .briefing-card {
+            background: var(--navy-surface);
+            border: 1px solid var(--navy-border);
+            border-left: 5px solid var(--sunshine-gold);
+            border-radius: 14px;
+            padding: 24px 28px;
+            margin-top: -24px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+        }
+
+        .briefing-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--sunshine-gold);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .takeaways-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .takeaway-item {
+            background: var(--navy-card);
+            border: 1px solid var(--navy-border);
+            border-radius: 10px;
+            padding: 12px 16px;
+            font-size: 0.92rem;
+            line-height: 1.5;
+        }
+
+        .briefing-extras {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-top: 14px;
+            padding-top: 14px;
+            border-top: 1px solid var(--navy-border);
+        }
+
+        @media (max-width: 768px) { .briefing-extras { grid-template-columns: 1fr; } }
+
+        .extra-box {
+            background: rgba(0, 128, 198, 0.1);
+            border: 1px solid var(--powder-blue-glow);
+            border-radius: 8px;
+            padding: 12px 16px;
+            font-size: 0.88rem;
+        }
+
+        .extra-box strong { color: var(--powder-blue-light); display: block; margin-bottom: 4px; }
+
+        /* Dynamic Trending Keyword Pills */
+        .trends-section {
+            background: var(--navy-surface);
+            border: 1px solid var(--navy-border);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .trends-title {
+            font-weight: 700;
+            color: var(--sunshine-gold);
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+
+        .trend-pill {
+            background: var(--navy-card);
+            border: 1px solid var(--powder-blue);
+            color: var(--powder-blue-light);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+
+        /* Game & Matchup Intelligence Center */
+        .game-center-card {
+            background: linear-gradient(145deg, #0C1E38 0%, #102A4E 100%);
+            border: 1px solid var(--navy-border);
+            border-top: 4px solid var(--powder-blue);
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+        }
+
+        .game-center-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .game-title {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .game-meta-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+
+        .game-pill {
+            background: var(--navy-card);
+            border: 1px solid var(--navy-border);
+            color: var(--sunshine-gold);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+
+        .game-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-top: 14px;
+        }
+
+        @media (max-width: 768px) { .game-grid { grid-template-columns: 1fr; } }
+
+        .tactical-box {
+            background: var(--navy-card);
+            border: 1px solid var(--navy-border);
+            border-radius: 10px;
+            padding: 14px 16px;
+            font-size: 0.88rem;
+        }
+
+        .tactical-box h4 {
+            color: var(--powder-blue-light);
+            margin-bottom: 6px;
+            font-size: 0.95rem;
+        }
+
+        /* Top Priority Highlights Section */
+        .section-header {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: #FFFFFF;
+            margin: 28px 0 16px 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .top-highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 16px;
+            margin-bottom: 28px;
+        }
+
+        .highlight-card {
+            background: var(--navy-surface);
+            border: 1px solid var(--navy-border);
+            border-top: 3px solid var(--sunshine-gold);
+            border-radius: 12px;
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .highlight-card:hover {
+            border-color: var(--sunshine-gold);
+            transform: translateY(-2px);
+            transition: all 0.2s ease;
+        }
+
+        /* Stats Bar */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .stat-card {
+            background: var(--navy-surface);
+            border: 1px solid var(--navy-border);
+            border-radius: 12px;
+            padding: 14px;
+            text-align: center;
+        }
+
+        .stat-val {
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: var(--powder-blue-light);
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .stat-label { font-size: 0.8rem; color: var(--text-muted); margin-top: 2px; }
+
+        /* Controls / Filters */
+        .controls-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin: 24px 0 16px 0;
+        }
+
+        .filter-buttons { display: flex; gap: 8px; flex-wrap: wrap; }
+
+        .filter-btn {
+            background: var(--navy-surface);
+            border: 1px solid var(--navy-border);
+            color: var(--text-muted);
+            padding: 7px 13px;
+            border-radius: 8px;
+            font-size: 0.84rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            background: var(--powder-blue);
+            color: #FFFFFF;
+            border-color: var(--powder-blue-light);
+        }
+
+        .search-box { position: relative; min-width: 240px; }
+
+        .search-box input {
+            width: 100%;
+            background: var(--navy-surface);
+            border: 1px solid var(--navy-border);
+            color: #FFFFFF;
+            padding: 7px 14px 7px 32px;
+            border-radius: 8px;
+            font-size: 0.86rem;
+            outline: none;
+        }
+
+        .search-box input:focus {
+            border-color: var(--powder-blue);
+            box-shadow: 0 0 0 2px var(--powder-blue-glow);
+        }
+
+        .search-box span {
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+        }
+
+        /* News Cards List */
+        .news-grid { display: flex; flex-direction: column; gap: 14px; }
+
+        .news-card {
+            background: var(--navy-surface);
+            border: 1px solid var(--navy-border);
+            border-radius: 12px;
+            padding: 20px;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .news-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--powder-blue);
+            box-shadow: 0 6px 20px rgba(0, 128, 198, 0.15);
+        }
+
+        .card-header-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+        }
+
+        .badge-cat {
+            background: rgba(0, 128, 198, 0.2);
+            color: var(--powder-blue-light);
+            border: 1px solid var(--powder-blue);
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 6px;
+        }
+
+        .badge-tier {
+            background: rgba(255, 194, 14, 0.15);
+            color: var(--sunshine-gold);
+            border: 1px solid rgba(255, 194, 14, 0.4);
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 6px;
+        }
+
+        .badge-source { font-size: 0.78rem; color: #E2E8F0; font-weight: 600; }
+        .badge-date { font-size: 0.76rem; color: var(--text-muted); margin-left: auto; }
+
+        .news-title-kr {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #FFFFFF;
+            margin-bottom: 4px;
+            line-height: 1.4;
+        }
+
+        .news-title-en {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            font-style: italic;
+        }
+
+        .news-bullets {
+            background: var(--navy-card);
+            border-radius: 8px;
+            padding: 10px 14px 10px 26px;
+            margin-bottom: 14px;
+            border-left: 3px solid var(--powder-blue);
+        }
+
+        .news-bullets li { font-size: 0.88rem; color: #E2E8F0; margin-bottom: 4px; }
+        .news-bullets li:last-child { margin-bottom: 0; }
+
+        .card-footer { display: flex; justify-content: flex-end; align-items: center; }
+
+        .read-btn {
+            background: var(--navy-card);
+            color: var(--powder-blue-light);
+            border: 1px solid var(--navy-border);
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .read-btn:hover {
+            background: var(--powder-blue);
+            color: #FFFFFF;
+            border-color: var(--powder-blue);
+        }
+
+        footer { text-align: center; margin-top: 60px; color: var(--text-muted); font-size: 0.82rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="bolt-badge">⚡ BOLT UP INTELLIGENCE REPORT</div>
+            <h1>LA CHARGERS <span>FULL BRIEFING</span></h1>
+            <div class="header-meta">
+                <span>📅 생성 일시: <strong>2026-12-04 13:02:22</strong></span>
+                <span>⚡ 전수 수집 기사: <strong>90건</strong></span>
+                <span>🏈 대상: <strong>Los Angeles Chargers (NFL)</strong></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Executive Briefing -->
+        <section class="briefing-card">
+            <div class="briefing-title">
+                <span>⚡</span>
+                <span>⚡ LA Chargers 주간 인텔리전스 종합 리포트 (총 90건 정밀 분석)</span>
+            </div>
+            
+            <div class="takeaways-grid">
+                
+                <div class="takeaway-item">⚡ **스마트 큐레이션 및 중복 제거**: 총 90건의 언론 기사를 정밀 클러스터링하여 핵심 이슈 위주로 요약했습니다.</div>
+                
+                <div class="takeaway-item">🏈 **매치업 포커스**: 2026 시즌 경기 (상대: Tampa Bay Buccaneers (TB Buccaneers)) (상대: Tampa Bay Buccaneers (TB Buccaneers))</div>
+                
+                <div class="takeaway-item">🎯 **집중 조명된 핵심 인물**: Jim Harbaugh (HC)(24건), Mike McDaniel (OC)(19건), Justin Herbert (QB)(12건)</div>
+                
+                <div class="takeaway-item">🔥 **헤드라인 키워드**: mike mcdaniel, daiyan henley, justin herbert, yahoo sports</div>
+                
+            </div>
+
+            <div class="briefing-extras">
+                <div class="extra-box">
+                    <strong>📋 부상 및 53인 로스터 동향</strong>
+                    <div>부상 리포트 공식 테이블(Injury Report Table)에서 상세 출전 상태 및 연습 참가 여부(DNP/LP/FP)를 확인하세요.</div>
+                </div>
+                <div class="extra-box">
+                    <strong>🏈 종합 분석 및 코멘트</strong>
+                    <div>현재 0승 5패로 시즌 첫 승을 거두지 못하고 있습니다. 다음 경기는 13주차 Tampa Bay Buccaneers (TB Buccaneers) 원정전입니다.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Trending Keyword Pills -->
+        
+        <div class="trends-section">
+            <div class="trends-title">🔥 실시간 트렌드 키워드:</div>
+            
+            <span class="trend-pill">#mike mcdaniel</span>
+            
+            <span class="trend-pill">#daiyan henley</span>
+            
+            <span class="trend-pill">#justin herbert</span>
+            
+            <span class="trend-pill">#yahoo sports</span>
+            
+            <span class="trend-pill">#henley trade</span>
+            
+            <span class="trend-pill">#Jim Harbaugh</span>
+            
+            <span class="trend-pill">#Justin Herbert</span>
+            
+            <span class="trend-pill">#Daiyan Henley</span>
+            
+            <span class="trend-pill">#Los Angeles Chargers</span>
+            
+            <span class="trend-pill">#Yahoo Sports</span>
+            
+            <span class="trend-pill">#harbaugh</span>
+            
+            <span class="trend-pill">#mike</span>
+            
+            <span class="trend-pill">#mcdaniel</span>
+            
+            <span class="trend-pill">#sports</span>
+            
+            <span class="trend-pill">#trade</span>
+            
+            <span class="trend-pill">#broncos</span>
+            
+        </div>
+        
+
+        <!-- Game Intelligence Center -->
+        
+        <section class="game-center-card">
+            <div class="game-center-header">
+                <div class="game-title">
+                    <span>🏈</span>
+                    <span>경기 및 매치업 분석 (Game Center)</span>
+                </div>
+                <div class="game-meta-pills">
+                    <span class="game-pill">상대: Tampa Bay Buccaneers (TB Buccaneers)</span>
+                    <span class="game-pill">구분: 2026 시즌 경기 (상대: Tampa Bay Buccaneers (TB Buccaneers))</span>
+                    <span class="game-pill">스코어/현황: 35-10</span>
+                </div>
+            </div>
+
+            <div class="game-grid">
+                <div class="tactical-box">
+                    <h4>⚔️ 공격진(Offense) 분석</h4>
+                    <p>QB Justin Herbert 중심의 패싱 전술과 오펜시브 라인 프로텍션</p>
+                </div>
+                <div class="tactical-box">
+                    <h4>🛡️ 수비진(Defense) 분석</h4>
+                    <p>Chris O'Leary 수비 코디네이터 지휘 아래 Khalil Mack 중심의 패스 러시 및 세컨더리 압박</p>
+                </div>
+            </div>
+        </section>
+        
+
+        <!-- Top Priority Highlights (TOP 5) -->
+        
+        <div class="section-header">
+            <span>🚨</span>
+            <span>최우선 핵심 뉴스 (Top Priority Highlights)</span>
+        </div>
+        <div class="top-highlights-grid">
+            
+            <div class="highlight-card">
+                <div>
+                    <div class="card-header-meta">
+                        <span class="badge-tier">🚨 긴급/핵심</span>
+                        <span class="badge-cat">⚡ 경기 소식</span>
+                        <span class="badge-source">Bolts From The Blue (SB Nation)</span>
+                    </div>
+                    <h3 class="news-title-kr">Justin Herbert의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h3>
+                    <div class="news-title-en">Chargers Injury Report: Justin Herbert full participant on Thursday</div>
+                    <ul class="news-bullets">
+                        
+                        <li>⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert, Patriots 관련 최신 뉴스 업데이트입니다.</li>
+                        
+                        <li>📋 **선수단 영향**: Justin Herbert (QB), Khalil Mack (OLB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                        
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-injuries/67532/chargers-injury-report-justin-herbert-full-participant-on-thursday" target="_blank" rel="noopener noreferrer" class="read-btn">원문 보기 ↗</a>
+                </div>
+            </div>
+            
+            <div class="highlight-card">
+                <div>
+                    <div class="card-header-meta">
+                        <span class="badge-tier">🚨 긴급/핵심</span>
+                        <span class="badge-cat">⚡ 경기 소식</span>
+                        <span class="badge-source">Bolts From The Blue (SB Nation)</span>
+                    </div>
+                    <h3 class="news-title-kr">선수단의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h3>
+                    <div class="news-title-en">Chargers Injury Report: Daiyan Henley, Akheem Mesidor DNP to begin Bucs prep</div>
+                    <ul class="news-bullets">
+                        
+                        <li>⚡ **핵심 소식**: Khalil Mack의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                        
+                        <li>📋 **선수단 영향**: Bud Dupree (OLB), Khalil Mack (OLB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                        
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-injuries/67515/chargers-injury-report-daiyan-henley-akheem-mesidor-buccaneers" target="_blank" rel="noopener noreferrer" class="read-btn">원문 보기 ↗</a>
+                </div>
+            </div>
+            
+            <div class="highlight-card">
+                <div>
+                    <div class="card-header-meta">
+                        <span class="badge-tier">🚨 긴급/핵심</span>
+                        <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                        <span class="badge-source">Bolts From The Blue (SB Nation)</span>
+                    </div>
+                    <h3 class="news-title-kr">Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.</h3>
+                    <div class="news-title-en">Los Angeles Chargers news: Justin Herbert nominated for inaugural Paul Tagliabue Award</div>
+                    <ul class="news-bullets">
+                        
+                        <li>⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.</li>
+                        
+                        <li>📋 **선수단 영향**: Justin Herbert (QB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                        
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-news/67475/los-angeles-chargers-news-justin-herbert-nominated-paul-tagliabue-award" target="_blank" rel="noopener noreferrer" class="read-btn">원문 보기 ↗</a>
+                </div>
+            </div>
+            
+            <div class="highlight-card">
+                <div>
+                    <div class="card-header-meta">
+                        <span class="badge-tier">🚨 긴급/핵심</span>
+                        <span class="badge-cat">📋 부상/로스터</span>
+                        <span class="badge-source">Bolts From The Blue (SB Nation)</span>
+                    </div>
+                    <h3 class="news-title-kr">Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</h3>
+                    <div class="news-title-en">Chargers claim RB Jaleel McLaughlin off waivers</div>
+                    <ul class="news-bullets">
+                        
+                        <li>⚡ **핵심 소식**: Chargers와 Broncos의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Jim Harbaugh, Broncos의 실전 경기력 점검이 이루어졌습니다.</li>
+                        
+                        <li>📋 **선수단 영향**: Jim Harbaugh (HC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                        
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-news/67506/chargers-jaleel-mclaughlin-waivers-broncos-browns" target="_blank" rel="noopener noreferrer" class="read-btn">원문 보기 ↗</a>
+                </div>
+            </div>
+            
+            <div class="highlight-card">
+                <div>
+                    <div class="card-header-meta">
+                        <span class="badge-tier">🚨 긴급/핵심</span>
+                        <span class="badge-cat">📋 부상/로스터</span>
+                        <span class="badge-source">Bolts From The Blue (SB Nation)</span>
+                    </div>
+                    <h3 class="news-title-kr">Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</h3>
+                    <div class="news-title-en">Chargers Power Rankings Roundup: Bolts’ season from hell only gets worse</div>
+                    <ul class="news-bullets">
+                        
+                        <li>⚡ **핵심 소식**: Justin Herbert, Patriots의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                        
+                        <li>📋 **선수단 영향**: Justin Herbert (QB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                        
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-power-rankings/67498/chargers-power-rankings-roundup-bolts-season-from-hell-only-gets-worse" target="_blank" rel="noopener noreferrer" class="read-btn">원문 보기 ↗</a>
+                </div>
+            </div>
+            
+        </div>
+        
+
+        <!-- Stats Bar -->
+        <section class="stats-bar">
+            <div class="stat-card">
+                <div class="stat-val">90</div>
+                <div class="stat-label">전수 수집 기사</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-val">23</div>
+                <div class="stat-label">참여 언론/소스</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-val">8</div>
+                <div class="stat-label">부상/로스터 리포트</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-val">23</div>
+                <div class="stat-label">경기/프리뷰 보도</div>
+            </div>
+        </section>
+
+        <!-- Filtering and Search -->
+        <div class="controls-row">
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterCategory('all', this)">전체 기사 (90)</button>
+                <button class="filter-btn" onclick="filterCategory('game', this)">⚡ 경기 소식</button>
+                <button class="filter-btn" onclick="filterCategory('injury', this)">📋 부상/로스터</button>
+                <button class="filter-btn" onclick="filterCategory('roster', this)">🎯 영입/계약</button>
+                <button class="filter-btn" onclick="filterCategory('interview', this)">🎙️ 인터뷰</button>
+                <button class="filter-btn" onclick="filterCategory('general', this)">⚡ 일반</button>
+            </div>
+            <div class="search-box">
+                <span>🔍</span>
+                <input type="text" id="searchInput" placeholder="기사 검색..." onkeyup="searchArticles()">
+            </div>
+        </div>
+
+        <!-- Full News Archive Grid -->
+        <main class="news-grid" id="newsGrid">
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Bolts From The Blue (SB Nation)</span>
+                    <span class="badge-date">2026-12-03</span>
+                </div>
+
+                <h2 class="news-title-kr">Justin Herbert의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: Chargers Injury Report: Justin Herbert full participant on Thursday</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert, Patriots 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Justin Herbert (QB), Khalil Mack (OLB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-injuries/67532/chargers-injury-report-justin-herbert-full-participant-on-thursday" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Bolts From The Blue (SB Nation)</span>
+                    <span class="badge-date">2026-12-03</span>
+                </div>
+
+                <h2 class="news-title-kr">선수단의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: Chargers Injury Report: Daiyan Henley, Akheem Mesidor DNP to begin Bucs prep</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Khalil Mack의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Bud Dupree (OLB), Khalil Mack (OLB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-injuries/67515/chargers-injury-report-daiyan-henley-akheem-mesidor-buccaneers" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Bolts From The Blue (SB Nation)</span>
+                    <span class="badge-date">2026-12-03</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Los Angeles Chargers news: Justin Herbert nominated for inaugural Paul Tagliabue Award</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Justin Herbert (QB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-news/67475/los-angeles-chargers-news-justin-herbert-nominated-paul-tagliabue-award" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="injury">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">📋 부상/로스터</span>
+                    <span class="badge-source">📰 Bolts From The Blue (SB Nation)</span>
+                    <span class="badge-date">2026-12-01</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Chargers claim RB Jaleel McLaughlin off waivers</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers와 Broncos의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Jim Harbaugh, Broncos의 실전 경기력 점검이 이루어졌습니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Jim Harbaugh (HC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-news/67506/chargers-jaleel-mclaughlin-waivers-broncos-browns" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="injury">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">📋 부상/로스터</span>
+                    <span class="badge-source">📰 Bolts From The Blue (SB Nation)</span>
+                    <span class="badge-date">2026-12-01</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Chargers Power Rankings Roundup: Bolts’ season from hell only gets worse</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Justin Herbert, Patriots의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Justin Herbert (QB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-power-rankings/67498/chargers-power-rankings-roundup-bolts-season-from-hell-only-gets-worse" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Bolts From The Blue (SB Nation)</span>
+                    <span class="badge-date">2026-12-01</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Los Angeles Chargers news: Kimani Vidal to miss multiple weeks</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Jim Harbaugh, Patriots의 실전 경기력 점검이 이루어졌습니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Jim Harbaugh (HC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-news/67305/los-angeles-chargers-news-kimani-vidal" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="injury">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">📋 부상/로스터</span>
+                    <span class="badge-source">📰 Sports Illustrated</span>
+                    <span class="badge-date">2026-12-01</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers의 53인 최종 로스터 진입 경쟁 및 Justin Herbert의 계약/영입 관련 최신 소식입니다.</h2>
+                <div class="news-title-en">Original: Justin Herbert Still in Concussion Protocol, Injuries Force Chargers Roster Moves</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers의 53인 최종 로스터 진입 경쟁 및 Justin Herbert의 계약/영입 관련 최신 소식입니다.</li>
+                    
+                    <li>📋 **로스터 분석**: Justin Herbert (QB) 관련 뎁스 차트 변동으로 팀 전력 구성에 변화가 생겼습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOc1ZIXzRYYzUwWTg1ZEVPOGNUcjZQV0k5c3cwdTdENGR4YlZLQm1URERmeVpDLXVwR2dxOWdWTGZ1LS0xOVd3QTFHc0FOZGNSZklOeC1yTF83N1hBQnIyQ3dXUm1zLUJwaHdFNTd0MGVDbHZzOFl4THRTS1J3YlZvTEJ6aGkxU1FfVWZFVHFVcEF6MjdKSzJzdU1ORE5LazF0eDh4TWtwVk1jQ0hN?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Bolts From The Blue (SB Nation)</span>
+                    <span class="badge-date">2026-11-30</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.</h2>
+                <div class="news-title-en">Original: Chargers Week 12 PFF Grades: Joe Alt, Denzel Perryman shine in loss</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.</li>
+                    
+                    <li>🏈 **주요 인물**: Joe Alt (OT)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-news/67483/chargers-week-12-pff-grades-joe-alt-kimain-vidal-tre-harris-denzel-perryman" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="injury">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">📋 부상/로스터</span>
+                    <span class="badge-source">📰 ESPN</span>
+                    <span class="badge-date">2026-11-27</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: DJ Uiagalelei to start for Chargers with Justin Herbert in concussion protocol</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNVTk5Y3JGMEY4d1Q2TTY5dkF0aEJEVnpRNDByb0pGZG85Z1FnZmNYYWMxd2pvU0F6dS1Zdkg0R19XOTJUUXZsb2k0RGpld3hET2xKRkxFamlZT1BrT1F3cjVad0tmand3X09hcjEwcG9LLXV6aXZLZ1EyR3ctZU5naWNuNkFiUzFiOXFQU1kwRGtTMnVoWHYtOFU3Sk8ybndqM1oyOXZZSnl3bVFvUl9YVA?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Bolts From The Blue (SB Nation)</span>
+                    <span class="badge-date">2026-12-03</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Chargers Poll: Week 13 confidence check-in</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Ravens 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-news/67519/chargers-confidence-reacts-sn-nation-justin-herbert-jim-harbaugh" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 Bolts From The Blue (SB Nation)</span>
+                    <span class="badge-date">2026-12-02</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Los Angeles Chargers news: Tuli Tuipulotu ranked among top 10 2027 free agents</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Tuli Tuipulotu (OLB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://www.boltsfromtheblue.com/los-angeles-chargers-news/67474/los-angeles-chargers-news-tuli-tuipulotu-top-2027-free-agents" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-29</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Justin Herbert, Patriots 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: What Happened to Justin Herbert? Why Chargers QB Is Not Playing vs Patriots</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert, Patriots 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3B5YXlLV3lTMHhQdVpkNFNPUDFVcENFRHJqWktkT1JqMXVNazhWbnVTYjFuUC1OSndQVlpvckNoMjZCcTIyN1ZWUUFrc1duYXg5YzZSOWJHdEtVOVNYU1NjcTBnY1AtOHloR3YyRHlCc1M0N1A0d0RUNFRjZi0wd182UFFjQ0V4UlAyemZzS2p3T2M?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Sports Illustrated</span>
+                    <span class="badge-date">2026-11-29</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: Chargers’ Jim Harbaugh Breaks Silence as NFL’s Biggest Hot Seat Gets Worse</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPTnF3NDV1OUtDcHdQZVFaeHhBWThLZF9CUGthLXlyakNEYzZWOFc0bmI4SFY5bnNuWWZVMVV1RkRTVXd3Q3dLeDF1OC1la3VpSlZPQVN4Z3pid21rVnF5Q3RKQnZ3MlM4cGZJTnR0LWYydDFTTldKQWZfd1BVSl9oY2FxQXlSY2dic1Q0YnA2Q3JOeXRFVVZDNnhR?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">🚨 긴급/핵심</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-11-29</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Chargers-Patriots Week 12 Inactives: Tuipulotu Active; Still & Mesidor Won't Play Against New England</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **주요 인물**: Tuli Tuipulotu (OLB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPY0Z6bUtQdHJFQWN4bmNXUm5sZ0drcldfUElPTVZNem05dUVOUzV2bmJoMEFWYUlOVUt6UFNKZ2txMVMyRHVNSTVmYlJya09JM0FyVG1ialZPekZNZjdaSlpmT2J4cHVNaU5xdFdFdTdodmFaeGlMczBMbHVpNmhFaUhR?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Sports Illustrated</span>
+                    <span class="badge-date">2026-12-01</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: Chargers’ Jim Harbaugh is Coaching Like He’s Already Left the Building</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkxvY1pEZkt1WVpFY2FUdS1zR0lJRVg0T1EyZTBiemJCTFlnaDE4bjNDai1ndnFTaV9WdEZucndGQXdJSGc2a3pCNnBINlZCUmdVbWgzUUpNSEdCS2ZDRmNJcG54SlpkeXAzbXBUeGNldzNwdVZTRlFzSllhOS1PNHBhTXU3Mm1VR1BENUhKSnlYMWdEMENvNGlB?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Sports Illustrated</span>
+                    <span class="badge-date">2026-12-01</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel, Omarion Hampton 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Omarion Hampton is Making Chargers, Mike McDaniel Look Like Fools by the Week</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel, Omarion Hampton 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNV3hYLWpxY1Vld2ZwN0taeGlxbU8xdEd2ZmRfV3FWSFMtZF80ams0Nm80UTNwUzBoY3VISzlteXFXTTJYbk4xNG1lNkZuSTJodGxOS1hTSThZUmhucTdiUkxxZ3R6TWxsaFlwVmQzV0xjOUxqYkVWMUgyUHZsS2tiRUFOanlRanQ4djVrZ1RwVjRQWVF6U3VrT09WRmY1TWc?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-11-30</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.</h2>
+                <div class="news-title-en">Original: 5 Takeaways: Chargers Reach Final Third of Season After Loss to Patriots</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNSU9yWFRPbmpDei1nb3M2N0dQX2x1X2N1U3ZzeHo3SHFFTHhJTWYxYUtGZ3BYd3JBZlIwZHkyTG9pSEZpeGJmV252QloxOXNWQUVoT3ZWR1h2bzdFWkFJVmk1eWZmMlBjNnR1em9FU214ZDNpY3FSVjY2bXFNUXZtMGptclU4U1JLQmFMUw?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Sports Illustrated</span>
+                    <span class="badge-date">2026-11-29</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Maybe the Broncos Were Right All Along About Daiyan Henley</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGV2U3prQ2xOZWh1dTEwM21mS3BPNlVoUG5ka3BFX2dXSWtJdF9ERlNGVDhYYXRITVlGa2NpRExrVnBPc195MkpjS0dTT25HRW9PdUVEeGR4b2R4aUpISTBiSGFUMWptVml0dnlqT0ZPaXd6WnFiLWF1ZERlMXZXRGpmbEwzZDEyOFNfQkVrSG4wYmJYWFlpUmdR?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-27</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: ESPN NFL Insider: Chargers Firing Jim Harbaugh Is ‘Firmly on the Radar’</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Jim Harbaugh (HC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPeThJcGg2ZlZmZFd4dkQ0SkFuU2hpVDRSWjdrM2pNODZRTkFxMmFpLVB3XzVvWFVnTUk3NFR3X1BleVNXVTRRLTVNV1RUM2ZWOFZqRDJZakwtZVNRMXRpUVR6TThDTlo5Z0JTOTZkNUo2dnExWDluS2VweWRNTU9BR3l0ZnJGSlpXeFFLR3NR?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-11-22</span>
+                </div>
+
+                <h2 class="news-title-kr">Jets의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: Chargers vs. Jets Injury Report: McConkey Among 5 Questionable; Henley Ruled Out in Week 11</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jets의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Ladd McConkey (WR)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOTF9kd1E2S3otdE9BM1hNYVZEeG5SR2xuYmh1RFFYNkYzbXl0cjE5THBQeVFmZWtzVDhMb0dhOEdobUlpUUZPRGMxQ1p5OWtUN0tFOTF5ODE2Z3Nsa3hta3lVcFNvSzZWUmZTaDNpWGdIN0ZNeXFVN2V0V2pja2REa3BLRWxqLWtrdVY2Tk15b3lOdkNpdm1IcmFjQm9tWkRpRWhv?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="injury">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">📋 부상/로스터</span>
+                    <span class="badge-source">📰 NBC Sports</span>
+                    <span class="badge-date">2026-11-21</span>
+                </div>
+
+                <h2 class="news-title-kr">Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: Daiyan Henley being out with a knee injury changes nothing about the failed trade to Broncos</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVnlLRGZMRjhMMDNGUXo3SThlNk1yUVp6WlcycWdKS0U1eEQ1NDFwVnFlTElBeFBfZG04MFRiR0V3Uk52OHRCeXBZb3dZT3QxQ2NfTVM3NHlCUVZKZFBRbnQyaFlKNmZhZmxEeGhEdFZreEJDZklscGxOQjlCYVJNaWJraXk4QnJraWYtbnlvWUVNWDBiM3BDUlg1SXNtUVYwUUJqU3pwTTZEdWszdTEwSERfNzdhRk9KclBMaVpJVjZadmhianN4TlF0X3diNEZaV1lvUHRDSkZib2NPQk5tVVUtT0ZNNTRTQ0E?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-12-01</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Chargers Release Unofficial Depth Chart Ahead of Week 13 Against the Buccaneers</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RTmQ5clhrNzNLdXVMb0VBZk1MYVRTMlhkQlI4M0R2ZDFGWGxGSV9MU296SFRHQUhkbUpxdmVseXhsT04yN2RQdnAxWTNtajZnUWtFOXdxb2kyWWJFSGoyWXI5SQ?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-11-29</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: How Chargers QB DJ Uiagalelei is Preparing for 1st Career NFL Start Against the Patriots</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ2JwUFJqbHo5akl2MGY5X0M3THpGNVNqVjA2cUxtQ3hjXzVrckNiLVhxWEtZRThyUnljWWhMR2dmUEpwOWtSNlQySjZtLUl6d180VERzQ2dyVW94UF9nWnNNMl9sLXFQRF8zb3F4dnV1UDZlYS1QNTRyNUJ4aUprbzl2MTczV0k?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-23</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: ‘This is bad’: Chargers fans want Jim Harbaugh to be fired after hearing what he said in his press conference</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Jim Harbaugh (HC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPeEllaU0wVnQ2S3h3bVNGR3pfdXI5ZlJJVWVWajZHVjRXRUxCVXVpa3ZhWFlCSXRGZWlOUmpOcFBXOTNMb1l1cWduS01PV0J1dkhRYUx6V1J3NVlEZ3kwdzhOeXBMbl84LWowZ3c5QUF5SnFiS20yd3ZiM1Y2cFROOA?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-17</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.</h2>
+                <div class="news-title-en">Original: Ex-Dolphins HC Mike McDaniel Called Out After Win: ‘Unlikely to Survive’</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNZG5VYTJ6ekVFX0NjSnRHOUtoMXdTRVJvY2gzTmhwaVpzZW1OVFppUWtKa3hJYUprVEZzRlk5RUpXZDNpbmlNM0RYYU4zSjFqZzJwZW04bGRMSG1OclRiYkVuT3UyYXVpb3h1Y3pzY01TQVVJWXh4NEhJNVFUSV9zZUtCZw?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 CBS Sports</span>
+                    <span class="badge-date">2026-11-16</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: Sean Payton disputes Jim Harbaugh's 'loophole' claim after Broncos-Chargers trade falls apart</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxOY2ZPWG1INFNHd21BZFl0alBxTWl6LWdnR3phdldXUlpfRlR6Q1RJbF8tQzI4XzNUdjR6UFpJdkg5aXZxb3pwY1FHRnlYR0FzUEE2eHdSNVVndUQ1S2lCZGt3T0pyOHJXT3BQd2xjdE9qQ0pNN2lGZlZCdUdfYlFNRmptNXRtQnRrLWhuSVZfcUxEWEJPUzRv?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-11-12</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: What Chargers GM Joe Hortiz & HC Jim Harbaugh Said About Daiyan Henley Trade Situation</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc2VGSDJSakdhcDZpTVZ3QVdHcFhpZnh4eWFNN3gxQ0NYS1dOaWdNX2djb2xkUjJzd1k5LTRKanJwUkthLWxfUzk1UmpmNG9JZFRLbHNOM2ZucF9LNWF4bFc3N0FQM0RaQUs4U18xaFBBTFhaUzdVaWtQY3hZcXNpdjk1TkZjVFR6?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="injury">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">📋 부상/로스터</span>
+                    <span class="badge-source">📰 The Denver Post</span>
+                    <span class="badge-date">2026-11-12</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: Jim Harbaugh accuses Broncos of using NFL loophole to back out of Daiyan Henley trade</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjRhVmpYd0tnc0d3azZnaTRScVJsRWMtdDdDRE5LUkdvanFZR1YyN28zRG9BaFQxYkhicVNTY3Y4d1J6U3RSTUxUVXY3b0xyMlZGazF5S0lVZVlXTU9sQkkyU25EWEtwcFFkOWhYUzFHdUxybGY1Q2d4aU52TmRGakwxOGNCMXJhd2N6MkU0OGFwV01XcjU0Vl8ybw?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="injury">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">📋 부상/로스터</span>
+                    <span class="badge-source">📰 ESPN</span>
+                    <span class="badge-date">2026-11-12</span>
+                </div>
+
+                <h2 class="news-title-kr">Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: Sources: Broncos-Chargers trade nixed due to concerns over Daiyan Henley's knee</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxQendMZy1XUzF6NXJCUDBWQ25rOGc5NUtLT3A5RVM4NzFsNHlOQnJadW1saU1tYmJxS1ZQSTI1M1BmRzcwU0FnbUtvcGViY0Q1U1d6cW9icVhTQ0pvT2N1dktHTl9aU2NtZFBqQTJwSjg5Y3hvdUU1ZlZvTWxJX3MyeDJQamktdVB2Z2tCMk0tdk95dmV5M1dTamItYw?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-11-09</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: 5 Takeaways: Jim Harbaugh on Mindset Heading to 2nd Half of Season & Updates on Herbert, McConkey</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEMxYmNEZkxCZEw1ZjJUUXBvcmJUVFBzZXJIUV92b1RNajdwcDhPd0NTUVRtLWtSeGhPdUdwTlV5NlFqZ0FUMUNNZFhnejBZVm1KaGRlWG1uNjZBQVZkOEgzS3V1NzVhM1pOR0h4YnBPc3FHSFlmSUNnc3dGcktwQVlsd3BWcUNRWGFjb3FSR0ZtNkw2WFR2dQ?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">⚡ 주요</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 CBS Sports</span>
+                    <span class="badge-date">2026-11-07</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Justin Herbert, Rams 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Rams' Quentin Lake apologizes to Justin Herbert for 'deli meat' remarks, Chargers not moving QB via trade</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert, Rams 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa2FlNEtra09aZVVURHZoYlJYMzZWbmhXOFFVNmN5eDFVS25SZUxmS0djcUlrU3poV0pFV3I5SHVXSi1VSXE3TnZPbGVtblRKalRPcDA5MC0za0pVNi03TWVmR0dJZTFoeXFQOVJxdDdTOGhMOWtmSThlOUx1MERaLVd4cjZGek9YVlJIem9UcHFnVDItQVJiYzJrRFR2c0tselBsankyT2dGdw?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-12-01</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Where Are the Chargers in Week 13 NFL Power Rankings?</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxbUFlcEU5RHo4Qi14TWFOTnVYeTBoNkx2bmZQWDZmZVBodFRXblpscVNETzZtTDZaVUluNU00ZXNnWlNOQnlKbmMyV1U2UVcyYXAxbnBSQ1Bkc3pmeUYwM184MA?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-25</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: Jim Harbaugh's days as Chargers' head coach may be numbered, despite massive buyout</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQR2MwQkZ4SG9QWS00Z091R1hJTHBrUE1jLVdTR0pGc2phT3Rya3ZPd1hBS1U1M3dXTGwzQ0R1OHVzTkRmaUdVb3dJZUN5M2Nyd0g1OVVaM2VaN0pJaTNJUnZFX0FzWU50RnVVQjlaS3JMTEllSUpQY3lXMmFLTjNoWlktYm16UExhcnJQc2ZR?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 ESPN</span>
+                    <span class="badge-date">2026-11-16</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Justin Herbert, Ravens 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Justin Herbert, defense help lift Chargers past Ravens on MNF</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert, Ravens 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQMUlIMVdoLXc3MXVsZ0tHNjZGX3psai01OFRzTTVtc2tyN2FmSmk4ZkNnTlRhRmp3QUxlaVFDVVU0REk5TVdzZGJiVnNNMHhsSVVUaWVMU3NnbmtJZXNrejc2UHdlSU9NWGpHWHRjci1tVGV0dnpxclZ3MGFPN2FYYVFPbEFsSkl5UEE?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 Sports Illustrated</span>
+                    <span class="badge-date">2026-11-13</span>
+                </div>
+
+                <h2 class="news-title-kr">Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: Broncos Fire Back at Chargers' Accusations Over Failed Daiyan Henley Trade</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQbHdyYzR3Vno3bG9icTNKNmVLWHJEU1VOQm1Hb1puOFZBdE5Tek9UNWVkVXZZcWNJbDlpa005ZHBacmRzeXRUVkx1M1E4TkI2R0JUVkp3UWNwRlNTQUN3OHY1anhOdGd1bzI2ZEtjRHg3M1JLU05xLWZmWEQ5cE9hc1JIVnBHR0xoTVI4WkkwMjR2d241WWhKUlQxa3NGczE5RDNWNDdzYjMwZ21fNGc?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 Sports Illustrated</span>
+                    <span class="badge-date">2026-11-13</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Sean Payton’s History Makes Failed Chargers Trade Suspicious</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQZF9SSFY4RlJ5bkJzd1I2R2QzNzFEY3QyM0xsNTgyNXRnLTQycVd5Z3ktczkwYXdfMW1KTF9Ecmk1NjI2MXFZM0s1ZGpCZVZSZkVsWVgyM3J5SlAxZEtadk54N1ZNZXhXd0VCdzVlWU1sSm9fN0l1SVlPejk5cEdLenFFaEF1R3BGbXRhNUtvcmlWcm8?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-13</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Did the Broncos use a loophole in failed Chargers trade?</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNRWlad214eElGUHliTVRlcGt2V28tT2o2UThWTjBtN1o5UXlNVklsVXNBRzFtVVBtazVDSHVzMzhOZlY4UWJVekVGSDJ0RUF5a21XUWNSQkhuMDlETGFzdTNPaGRtV1pVNHBhVWxQSnp3QW5Oa3dGeGx2YUplRE1kY0R1QTBwMTJlNzJ2eVBR?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="injury">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">📋 부상/로스터</span>
+                    <span class="badge-source">📰 NFL.com</span>
+                    <span class="badge-date">2026-11-12</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Broncos backed out of trade for Chargers’ Henley over surprising issue in physical</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3EwbEQwLTZZOHpSMHhSTE5pb3FrSzVBbGxYeVg2SzdHdkV2X1pld1U5TkxkSk9LeE11WUlPZ05KYzdSR3RsYnhZMEkxbnpSeUt6SVRLMmgxUFQxWHdBcEhsejV0QmxNaDI3aXZCNjFkMVY5WTc5N3NBc3BCMndYYlhnS0JfNWgtQ2ttY1ZrRmhRRFdrWEdJNG1lajFhc1VxX2xSUnAwOTVzdw?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 New England Patriots</span>
+                    <span class="badge-date">2026-11-30</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: Los Angeles Chargers Postgame Quotes 11/29</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE5NZUdkYnJsQWxnVVR1U2txVjQtaHd4ZUppQ18tTW9RRXVxaUFLTW9meG5sVFczbGRHVlF0WE9kNVRDNzRwTFlkREg1Nk9lQTVqLTRsUy1BRHFnVnV2Z01JQzdhMG9XTnY4NTlxV0g4aEFLR2Z3eWFlXzBvX2k?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-11-26</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers의 53인 최종 로스터 진입 경쟁 및 선수단의 계약/영입 관련 최신 소식입니다.</h2>
+                <div class="news-title-en">Original: Los Angeles Chargers Sign Quarterback Jake Browning to Active Roster</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers의 53인 최종 로스터 진입 경쟁 및 선수단의 계약/영입 관련 최신 소식입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxQekwzMlFHcTc4WmJCdng4bzZxQzRocEVvV0tVZnhWSkxRSEFTVl9uTjlUd3AySUJDZ0pfSkFBUDBzWnE4TFJZQzhvTmY1dl92Sm95R1pBZmFoRDQ4OG4zMzZwU1RvallFZ2M0Qkl6NGd3QTBaRUh2UHczSUZQV3VvS2thNA?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-25</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: Chargers HC Jim Harbaugh Makes Public Comment About His Job Security</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTHJZREJoMC1iMWN5YnJRTmZjVTNxVnN2UDU2ZmphTklqTC1QcmxXeTBfN2pKOVJGNXVkQk82aFI4MGtTUk1ld1Z4aVdkdUFvTmh0SHE3YXAwYVIwSEhweHJBbllLMDJvd3lRVzNlWW82SGl1aU5UU0QweTBkQWJtTDBDWDQxZjVaR0dJ?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 The New York Times</span>
+                    <span class="badge-date">2026-11-17</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Sean Payton: Broncos used ‘no loophole’ in failed Daiyan Henley trade with Chargers - The Athletic</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOS0UxVlBCY19veThuUExqeHl2QmJRaDJJdElTNmJVSk1wcDU4UWFZMlZ1cWpkN0xDdU9qWF8zZExrdF9xeXdZTWNSR1VyVlZidnRKRm1ldjNiTWhTUFpubkphM3pidWxFSkZxREpzZzBqeld5NHNUYkdpZDRHd1ZIOVRaWFFWdmZIMUo3ajRhbWEwU0h4R1VLNzZ6SEpheml1QzVv?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 The New York Times</span>
+                    <span class="badge-date">2026-11-17</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: What I’m hearing about Chargers-Broncos trade bitterness, why Jonathan Taylor stayed</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxOSS1oaTVxb2pMUnpRNldkSlBJd0xMRGhpbkhMdVdzUldpMXJia3cxaGcxcFNHa3dFZDF2dWxSRERWVmpFU0Q2V29MVFB0MXdxV3N0LU1FSm9YdXpVX1hnYnd1VWRxVGh5UzRiQ1U0Rm0zWUttVXJveGE0anFtNmc0b2lqVDZrZkEtdjFnYWd3ak5oVThOY3lZblRWRmJXXzg?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 Bleacher Report</span>
+                    <span class="badge-date">2026-11-14</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Shades of Maxx Crosby, Inside Broncos-Chargers Failed Daiyan Henley Trade Detailed in New NFL Rumors</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcUVPTGZsYTAzYnF3Uy11WFVUeWw5U0NvT09TRnpYTm5YS2w4UmkzenUwOF9OUjlfZWJHSERmNzNCaDNzOVBUQ3hhY1gxVWdDOGxpVTlPTVdTbllRa0Q1Tl9KNkFoaDU4cG93T3BLOGM5UzY1QzJ2TVp1UFJxTERJQi1KVG9nMUpWTVRIb2NxT1dNZVJvcFM1U3UzQk1peFJYN0lreERmdFdpZmFqQzlJQ1BTcDdTZlJhcnpBMGlsU0JHTEhZbTlReGVXc0VmSXVrUlhtcA?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 The New York Times</span>
+                    <span class="badge-date">2026-11-11</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Chargers worry a trade would send the wrong message. What does keeping Mike McDaniel say? - The Athletic</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPU0dDLUw0Y3J0djFBZ0gxNGlUYXB5RGJnaUI4Ykd1NXc5V2hKeUM1RmwyUnZ6c0lrUk5RRlo4NE05RmpHelNiNi1rRURtd2loaVo5Vnc0Z1p1emRMUnRFSG04bHhiV3dfMDNVYUdjaUxlV1duT3dzSnNxeUxaQklDUWJSRlpsZlVLR0xILW9VZU9HSFpYUXA3NlJIeTdzcDg?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-10</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: “This Is Worse Than Brandon Staley”: NFL Analyst Claims Chargers Players Have Quit on Jim Harbaugh Amid 0–8 Start</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWHIzZ1FneVRpM0VpVnJjN2E5S0JVU2VsQUFoaXd5OXV3UUhIMkFhcE01aXVTcE9HNXdoU3Ewd3g3NHc1Q3AwblBwOTJJMkllNVJmMncyTnlFeHdXazVVNmxtYkdxNi12cGE3cVNhd0Y4TjVjTDROd0lDNWhpNUhMeEhQQ3FYaTRs?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 NBC Sports</span>
+                    <span class="badge-date">2026-11-24</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: As Chargers struggle, Jim Harbaugh's answer on defensive playcalling raises more questions</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYXIyU3hzRGVLMVhRR1RLSWhrUTU2cy1qVnZqTnlLZVFGNFpwd0F4TG5RVzFWWTRaclpaMXhYbFlGdVFxV0JoeDg1MnlEenM3ZGJSamlFeUdkd242NXFEaDA1WWdUbGFEbDhRWWpoM2NyZnNYWmFvVkhyMlR2NDRqZDVUQW9FX2QzWU5Damx3bE9ya1lFVVpSa1podnFHbEtwdTREMzhTSGt1U2gxZ09ZZlg1SGF4aGFZN1V3UEs3YVZBR2VEUUF0bmI5Z0JzcmdKSzNCY0FaOHJ3ZGZoNXhlQnNnLUs?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-20</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: Is Jim Harbaugh On the Hot Seat Amid Chargers’ Abysmal Season?</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxQZzJKUXdjNGE1T2ppZWxpYktuMG5fdkxhazlxRW45UjFNS0NwSjVERTVRTmFyTlA5SWxHdjFQbFg2eURuM0UwbUFaR1RqMzlidzdrdjI2Slk2c1hBTXNNMnZFQldLakR4QVVTamgtRU93OVRkOFRGWmlGeFJFbUZBWA?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-16</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: Broncos’ Sean Payton issues response after Jim Harbaugh’s accusation</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxORGNCOUpycHVnYTdZeUJFRHRxSmQ1Qm5tNW1tNUl4TDIxVzJMbk9iZU9ubUV1SkNLRjRVbFNyU2NtbW5uVU84VlJuV1M5WjgzYkhaaE96TnJ0Ulp1V25tTkR3WHB4VmlRNzdhb1NRc1NZQ01DQUEzSTFLVFlFVEVYOFdSNzNKRW5lUzRKNA?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 Annenberg Media</span>
+                    <span class="badge-date">2026-11-16</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Broncos reverse course on proposed trade with Chargers</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxQRDg2NU1ZcVpzSk9RWWJURWVJd0ZHa2VpUmhIVXBzRUNUaVI0LVVzNTFkTnVlMmpKdmRIRHdlUHZuX05GbmlGX3RfMWYxblNnNmJxVkFubGNEbTI2Y29yWGRCaUdmSUlQZ3I3eUNVV0VQUmpnYm1YdVM3aUpfTTlGdk8tdkwwN1hobEQ5anVxc2t3X21GNkQtX3Zpd3p6UkpkdUE?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-11-13</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.</h2>
+                <div class="news-title-en">Original: How Daiyan Henley Has Leaned on Chargers Teammates Following Trade Situation</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE5QYWZYSG51Q21pY0RiSnpSbk5OUHh1Qm50bGF0Zm1wYzNPbzFreVNxNVBtRGpvS1R6WEhIblU5a3d6ekNPOWpXak9RUTZxekRPMmFWTmJLTUNvQ3hnNHMzLUdYQ0tTVF9GZ0hGS0syQWN0d3NBV3NIV2RB?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="roster">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎯 영입/계약</span>
+                    <span class="badge-source">📰 The Denver Post</span>
+                    <span class="badge-date">2026-11-13</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: How the Broncos-Chargers trade of Daiyan Henley fell apart after his physical</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjFqLW1fLXYzR3J2ajdtVk5qdEFLN1pNR1RPTzhFRnhQQjl0dVpQUDhKcGpPUFFZN3ZVNmg0Y1ZlUUlXOXRsNWt4WG9UU3NIbHlVc2pud043eE9xVzlVdGpNUFpjQnY2SzduR3lyV2o0WHdQRmp0V0V5SEJZYks0Qk13?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-08</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: An 0-8 record is not unfamilar Charger territory for Jim Harbaugh</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZMW93Zm5WV3dQWldvTjFYMDlkRWw3dnVnRWZDc19sT05lelVhUnFWNjJWbkJ5TDRmYmF5c2pqOTJCUThsQkUtT01JWDhpR3Y1TEVTckZDTGcyMkVEOW8yLXpZVVJaTVk1bk94Q3J3Zi1MZmVQVEpQeWIzZ3FnUQ?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-11-06</span>
+                </div>
+
+                <h2 class="news-title-kr">Texans의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: Chargers vs. Texans Injury Report: Njoku & Perryman Among 4 Doubtful in Week 9</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Texans의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE5zbldobzdJWEQ5S3hDR05JYkVZNkF6S0tDcU04Z0hrdjhsUkpGODZvLWZaZXNkVHYzNDBDZGY2QnhxZUdab1hmUzJHbmNIRWItWjdCMU1LZE1kQjR6dUE0a0pzTlZxNmZubTBGREZwRkkxMmtoWktBdQ?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Newsweek</span>
+                    <span class="badge-date">2026-11-22</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: Jim Harbaugh could make surprise Chargers exit, NFL execs believe</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXpBYWRCRDdsMVhvczhGNW5GWXFBRld3ejdDUUdjY3Q0TkFFSXZWdDdhNmJXcXJmeFFNX3daU3ZLRVprV0ZDYWRmOVp6U2dYaEtCbnBqR0lEeHU1aVBHM0psQlE5TExCUkhxaGJfNjlSQjBEWDU0bmJZRVZlMTZwcHdqOU15Vl9VaHhfZ3c2Xzk5akZMTXg1cEc4SjdKSWlqNnhoTmtoaXBseFRKRTl3?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 USA Today</span>
+                    <span class="badge-date">2026-11-19</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Neighbor calls LAPD to home of Madison Beer, Chargers QB Justin Herbert</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxNbVdnQTUtTVpPU3owOUdDS3VMVEM3czBpM251UFY1eU1KbHhVa2RRWHRLdVVPc1htN2lSa2lVTWxhckVpcl9SeWpkakVPR3BkLWZWX2NKWk5KWTRrWENOUFBPYjV2SS1fQ0k0TEplUS1ORUczTUdHQjRjdW5RVndXLUY3VnhmRHNtOVlkdWZ2dlpyU0NyWmJ5QWZzeHBoV0NldXY1Nk90NVJlVG9YTHNiZTBLVk93Z0NPMnp6bDE1OA?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-11-17</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.</h2>
+                <div class="news-title-en">Original: 5 Takeaways: How Chargers Battled to Emerge With 1st Win of Season on Monday Night</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE9SQm4yUjFJYUhTV3M2MVBvVnpCVjd2UDhyWnZ2cUZmT2lOT191UVRac2JOSFI3TWpTNUZLSDJjLWZ3NGV6U1BSc191TU44WGJ2N0c4SHJDZGdwcmZGV0FSYi00YkxZSlN6dkE3dmtCYU8xV0J3S0hrdXJB?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Baltimore Ravens</span>
+                    <span class="badge-date">2026-11-14</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Ravens 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Ravens Rule Out Jaylinn Hawkins for ‘Monday Night Football’ | Who’s Playing, Who’s Not vs. Chargers</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Ravens 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxOc2s2UE11SU5IYTVpcmt5RmRsMDczNldKNzlKNnlsUnhCdXBFdmNNdUVvaUFYWU5zVDBxUFV4Wld4V3lkV2xSaUdzVjJkdFdnbEd4Zjh2bzk3ZUJLNmZSQkVoRG5sYW5OSnhfbUVsbXUxNkhyRFRSNG1VVEFnOFpOT004aXk5QmlJcnVGN0RMcHk?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 NFL.com</span>
+                    <span class="badge-date">2026-11-12</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Justin Herbert, Jesse Minter 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Jesse Minter discusses QB Justin Herbert and the Chargers ahead of Week 10</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert, Jesse Minter 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWhBcmxIMXV4UExEdGpTU2dkTFhGeWJjT0xUMmczcnVqTkZ6V3h5UUxHNXNhTm95Rk5Wb01nQUo4Wi1GTlE2bFhNb2UycmlQZzk0SGVUakdEeWNMT09OUzhYVE9YbkhPNXE2ZDZBckEtVW1hT3J0QU01bUZoR1A1R3FJaEN6YTJKYXYwc1UxX0p6REJMYXh1S1J1bjh5QmxUcjEw?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Los Angeles Times</span>
+                    <span class="badge-date">2026-11-08</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: ‘It hurts the soul.’ Justin Herbert sacked eight times as Chargers fall to 0-8</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnFuMjlPLTQ4cjdwaGJqR1hTMm85RGpxMXN1ZzNPQnNSSXFsQWllc0swclFSeUVueWhjcktnM1Bub0I4U2VZVTQzR1d4cEJLV093Wk9IUHBKMDVoa3VBVUw5ZWJhVWtGejFfTTVMVzhzMkh0dVVYdHdHUTV3QkgtX0RhdE9wVGFUb2ZWT0t5U3Q2OGZlVFkyeW9fTHpweWRtQldkUHgtOEYxbl9xcGhITVcxcnN6UQ?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Los Angeles Times</span>
+                    <span class="badge-date">2026-11-07</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.</h2>
+                <div class="news-title-en">Original: Chargers haven’t scored a touchdown in weeks. Mike McDaniel hopes a new view will help</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3hsRWc3elphaHhDNGswckp4YnN3Z05sX0Fqa016RE5qMEdKV3JqdUlOSERJckMydVl4WFZqYVgtRXNEYlU3UkxLVmhSTDJrZV85Ny1jODNlSnpuREVodHZwREs1TURSZHpGZzhsS2xwYkhBaE5QVmZVLTVPLW1FdFhhVWVyc3ZqTkxlbmw1TnVid0owRThJeW04aDdnZjN4bV9aSmc5ZlNzM0N5R2dEVzZmRQ?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 New York Jets</span>
+                    <span class="badge-date">2026-11-21</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: A Familiar Foe: Brian Duker Prepares for Mike McDaniel's Chargers Offense</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel, Jets 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNd0x6Q0FwOUVzcVVKbkhxeDN0QUlGaTVYaG13dDJDbmtTLXBvcDlvcndsRnNfdE1CSVFEcnpZX3NfbE9zWkhmendXNDFRWGNRVnpzOHN3UGFWVDdjNDJST21qNkI5aHVaRVZZc3YtUTZLZXA4VzhweWtQalZMTlBFVTRXWGlBUnpVQXJEM0c0eW5ueGNITmgxeDJvZFY1YXFLLVpuMndVbHBfbC1QREd2TURSQXJpMFNhTHNBejdmTGJRLUN6bFpQdWZ3?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-19</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: Rumor: NFL Executive Raises Eyebrows With Jim Harbaugh Speculation</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>📋 **로스터 분석**: Jim Harbaugh (HC) 관련 뎁스 차트 변동으로 팀 전력 구성에 변화가 생겼습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPNFlXQVFteVpwVkZ1REYwa3NTNGlNb2RGZVhvV3ZrOE9vdXFneF9LNlFHeThPd0tMSjlhalZvSzI0dVJFUXZ0SnJGd0lDeHNnTHVON0JwRTJGeEUxcUNzWmU3NGMtNFNiZGpMMDlGdDY2WExlempEQ3dQc3gwTFFNbS1EWmVVcDVrMzZEWg?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 ESPN</span>
+                    <span class="badge-date">2026-11-16</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: How Chargers' Harbaugh, Ravens' Minter can revive seasons</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ3J4VG1oMXhhRGtSZVFxOUNHb3d0bTN3ckQ4ajZqY0M4NmtnU2gtQ3hJTVdFeHY2Zm9YZE5KM0lfYU5JUDdrdXJkTjZVWWdiRmN5S2tyeXlFOENMQXdiZktmeGl5NjYycG43OEdnNm9NU3ZZQmtnSUVhTC1kRTdhelZuZEtrckJLT0FhYUdpcFEwMTEtU25TcVFn?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-16</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: Will Jim Harbaugh get fired by the Chargers?</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Jim Harbaugh (HC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPVW15UTRSU3c5Q29QcmVfMU1SZlhra1VZLUFCVnNxbFZmN2tVYkdydmVxWk8xeUU2cW4zc2F1SnlFSG5UUlV4NEQ2RllyTDYxX3V6eHVMd1RLTEVEU2NLQm1fSlpuN2ZnaS1xM2prdDh1UUhSWFUzU3N0TkZKVkRBWVFn?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-06</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</h2>
+                <div class="news-title-en">Original: Jim Harbaugh’s Job Looks Safe for Now, but the Chargers’ Collapse Is Putting His Credibility at Risk</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.</li>
+                    
+                    <li>🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxPZHhQSkFXdWJiU1FmZHRwd1NJdzdaUWs1ZXp5eG5Pd01kSlcxd3NiZU84QzQzejBMZC05WG9qaktidGNjZEZCa09OcDNibjY0WXRqclR6WkpHYmJQYTEyYnAtWE5pZ1Aza1BZT0I3clQ2Wm4zTWtHbUNuS0NraDk0amt3?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-05</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Chargers’ Mike McDaniel is still calling plays, but he’s making big change to turn around dreadful offense</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPSmZlTk43QVZkTFBJMFVaeTVWMG12LXptX21DTTZReHdka1VNeFVLblVQam9ZZzBCZ3ZUUTNITThaMFJLNE45SUt0OHNKaWRZUDZHcEFKeEFvVjVpSFdNeHRuTXhDWjVuNDdiXzBpN0Zwbkc3TGVpeHkwMDBoWGI0WkRmRWlkUk94MVhzcGZB?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 NFL.com</span>
+                    <span class="badge-date">2026-11-04</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.</h2>
+                <div class="news-title-en">Original: Jim Harbaugh talks pushing to achieve Chargers' first win</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Jim Harbaugh (HC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3N5bUNEUHozUnFXOWlmU2Z4cmsxUW5oOWoxR3o5dV9CWXo2VTczeVJaaXFBSUFvVmJQVUU4a1ZlWWk2RDl4YUctWW9lTDFhQmdCX0lMZWx2c0p1NUZHNk1YWlJfRWdBU2JvNFJLaUZYcVhpRXRjQWVKODZUeHdmd0NQd244MDdzbngw?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-11-25</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Los Angeles Chargers vs. New England Patriots: Where to Watch, Listen & Live Stream</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQZkZGbFFpVXozZWFtN3R2Q3g1VUJBTlBVTVM2UzdEOXhsbFVIMDZySV90Z0ZOSUxscVJCMGhsSmJnd3JhY0JTSndJNzFfUWEtUDFHMHkzOFN1X0hGZy1jTWR6NDJORnNwd1QtM2lTem9oRDVwRFRNbE80QmNidjVJeF9aTk4wbmNWN2JlRg?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-20</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel, Omarion Hampton 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Chargers’ Mike McDaniel sends clear message about Omarion Hampton</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel, Omarion Hampton 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaW41bUY0OGVuQ2pVVEsxYzRzSmZhMXZQczgxWUNSeWdpZlcyQndQa2hOMVhyV0p6THlNZS02azh3bEFMZUVfLVJ5emZRVTRFci05dURKcEMyNEJhYzJRbC12Q0dEZjVxS1Z4Q3B4WnhJQmpISGpzcXdhWmg3TDhhekFxRzltM25KRnVz?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Sports Illustrated</span>
+                    <span class="badge-date">2026-11-20</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Hints of Mike McDaniel’s Chargers Fate Keep Emerging</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPWTMyWjJ0cUlXUk1uMk9laVRPX1FWTlNBSlQ3NElHU2lSNFY3eFk3a0JFb3NyS1NOU0g3MUc5RVhfY2RSQkhnNmhBeHl5b1UyazVPTjJHbjJvYV8xRFBFM3dwVE1GbFEtdWhWb19oNGI2RnpDWWwwTGw0LXNKSzFjRWEwYkctUQ?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Sports Illustrated</span>
+                    <span class="badge-date">2026-11-14</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Former Raiders Executive Goes Scorched Earth on Mike McDaniel, Chargers</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>📋 **로스터 분석**: Mike McDaniel (OC) 관련 뎁스 차트 변동으로 팀 전력 구성에 변화가 생겼습니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlU4MjZ5X2RXSWtlOWNhZWVGajVfXzJ6UmFKd20ybDFsWndWUkJBRjRtR1dJVGZsQW1CRDBEWDRiWkNTcjY1WGVpWGJFaEkzV1BwcUV0bFFrZGZnMEJLM2Z3eGxtTU1wbFIxLWZ6UGV2WWRsQno0anRKTFlOSWxJMjN1YTlVS2VNMzRDUmVYM3Q2OVBlSlpJ?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-07</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Mike McDaniel Makes Unexpected Coaching Change as Offensive Pressure Mounts</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNZGVLRkFQcFVtc2ZIenpueUszOXVVcjd4ZlpHeU01eWNzUmo2a3VzY1pVbzVFcFdYVy15Vy1qZ1Fxc0k2RGJLcFItM3p4WDhOamxkY1dfV3U2UVhDRElTSVpneDM3RWFMYnlpYTZwVFFadlJ5NmVGZjNMNXM5OTZRV0hrc1Byc2lta3BKYVJWUC1tdw?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-05</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Chargers' Mike McDaniel makes surprising change ahead of Week 9</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxONjUwS3ZnN3hWalRjUmRLZ2NGMm1VZlJYclVlY1AtY1FBNk16N1RQdGlqd3J2a3Z5cWZ4Zlo2dkplQWVnNlRXaXpmZmhyMVY0cGhpSDdKY1QzdEVjODMzZU5ZOHc5QkV3UC1vejM3cG5reUFWQ2lnbUc5V2NxSXlRU0FuY051NDlmWVB5Z25GLWdaZw?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 CBS Sports</span>
+                    <span class="badge-date">2026-11-06</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Chargers' Mike McDaniel to begin calling play from the booth: Desperation move or possible fix?</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQZWc2SG15ZldXTVJMYmRsQ0ZrWWRMLVZtRlY5dmpLSi1kNkphd01CTWFIQTExMnQ2aHF6VmdOR1pZRFBvRVYxOWkwd0puSGY2NHFIcl9jcXU2S1NzV2ZOYkN6Y182Wi1tRzZvaGFvOUt0ZGdNcFVDOEl3Z1FBRW1QcG95MDE0Mi01aUtTcVdvTTVPMV8zeFZSdm9lQ2RDVDUy?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 Fox News</span>
+                    <span class="badge-date">2026-11-05</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Chargers coach Mike McDaniel makes major change to try and spark offense amid dreadful start to season</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxOVEJpeE8tQmxYMVkyWnE3SFJYck9Dblh6NEhGMHNYUHpDRndweTB6RloyOHVxbS1VM3d3R3V0ckQwckJZaVlGbFlNMHBtSGNpOVA4Z2VnQW5oRG5jNENiRjJMaGZuYUhjLWtzUFBIc1FWbE5TVzJOZ2s2SWhKU283YXhZM2RnRUxqeDE1RmVTWGZYemF4N0k4M0VXdi1JaTM1TV8zXzJEQnJzejFkU1dLRWZvYkM4cDhwUlppWkswb0ZhTV94VlE?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Bleacher Report</span>
+                    <span class="badge-date">2026-11-05</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Mike McDaniel Making Chargers' Play-Calling Change Amid Offensive Struggles, NFL-Worst Record</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQWdJcWJIcTZYaWVtSVplS1BkcXIzRmZ0bXB5ckdCQnBkcmtrYWEtTGIzWXZIT0JGR19NbS1pdlhjaXpoYlFiVHBGNkt1Yk9mUnBrOVNGX3NUZWxtNFJvTEozRHFUMnBvVGJRQXN1dGl5UWRoOEk0WEVUOFJ3aVk3R0dRNVBTd3pGOE1tTHlFbzBtc3dEQ1c1ekFkRnlvSjAyekNZNWxkQVdxNmRiOThocWtncHBpQ0NIc0R1aks1c01NRXJ3QnRvYl9FMzFNS1pYc0E?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 The New York Times</span>
+                    <span class="badge-date">2026-11-05</span>
+                </div>
+
+                <h2 class="news-title-kr">Mike McDaniel의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: Mike McDaniel to give moving upstairs a shot amid Chargers’ offensive woes - The Athletic</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Mike McDaniel의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Mike McDaniel (OC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxNbGJycU9WdTloOE1Ib3R4TGMyN01iUFZyQ09FMjMzNWJHUlJlUWx0ZU92YlFCQTdKVURNUl9FSFBDQm5xNjNOVEtqMm4teUQySEJsRjFNMEd2REp3QWNuNU14UUIySzZ0RFoxdTVFcE1Rd1luUU5FQlhjSU53VFhnLXBubjRHMU92cDJwOXNHOFVPWkgyUTJCNnVQd0g?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-11-21</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Los Angeles Chargers Activate Trey Pipkins III</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1TN0RZOHZ5Rnp2WGU0VGlVVWw5a2IwNXQ4enVGNFFhNURJZC10QndaZGtKcnJiY3AyYVVfU1RZV3pEX3JfaEZaUEl3VlptUDNwcHdFUG9HX2hfRFpybXdYOUZoVWJVTlRhb1VOdw?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 NFL.com</span>
+                    <span class="badge-date">2026-11-16</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Ravens 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Week 10 Monday night inactives: Los Angeles Chargers at Baltimore Ravens</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Ravens 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHh3R0tLQVNEWjBMYlE3MFR2d1RfOGRrX29aZnd2M1Z0LVFCUFNMeEMtSUViRkw0U0FGTFc5dEZXcFpmUDVtRC1YYXZIRWdTNEJqYUFXWGt5eDdIZHpXdnp4YXdqM29BcEJfWjl1M3BBOEVBTXF2LUE4VXlid2JBX1Q0Q3VlYnFfcFg1TmttQ3pBd2FUVmE3RXhMYzE?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="interview">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">🎙️ 인터뷰/발언</span>
+                    <span class="badge-source">📰 SB Nation</span>
+                    <span class="badge-date">2026-11-09</span>
+                </div>
+
+                <h2 class="news-title-kr">Jim Harbaugh의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: Jim Harbaugh is a clown and the Chargers are his circus</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jim Harbaugh의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Jim Harbaugh (HC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbWR6d3dBTjdPaDNuMUtSUjZoVlhtSVozUUt0eGRmSXAtM1FmZkNIOW53NU5rYmVJSlRnSFlqbmhYX0h1ei10RTg0YlZFOENPSnRCQU9CYkJPWXplZXpDT1Jfa0VFSzFtaVRFVzRhYmNOZFQ1RElneTByYXRJQUZlSmtzUFRVYnls?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Bolt Beat</span>
+                    <span class="badge-date">2026-11-06</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Chargers OC Mike McDaniel makes big change in last ditch effort to improve offense</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOOW1TQmUyeWtzdkxYRjY1MWszWE5NX0pSZ19NOTJEMTkyelRLcE8ycDBtSVhTRFV3R0l2SGw5ampxenR6cUw0blVvUHBkdzBvTXF0RWlsMUFjUzQzWHpCM0VxQ0pTLUE1ajMtME40ZkVIU0xQcjdKX1FEVlJtS194LVFRZFNneEYzLWRwdHRVRjN5WGd6OHZPb2R0ZXZkal9Ud0E?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Orange County Register</span>
+                    <span class="badge-date">2026-11-06</span>
+                </div>
+
+                <h2 class="news-title-kr">Mike McDaniel의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: Chargers’ Mike McDaniel wants a new look at their feeble offense</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Mike McDaniel의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                    <li>📋 **선수단 영향**: Mike McDaniel (OC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxOcUY2Y1ZISTVpTmh1a0s0U0l2Unl4ajV6cUxIOFpJcDZXZUcyWk94bm05LVZLbk1VSFNrM2psdzBveTJVd0RxQkZBNW5YSmtGOXpzZ1p0TTNScXZUNDhKQ05sMy1qaXdGbTI5Wm1TMzBQVi1nNFlJei10UVkwS25RVjhXWFN6MUpiak91bmRCUUlrYXVGcFpocHdSQXN6N3BCQ0JYeQ?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 DAZN</span>
+                    <span class="badge-date">2026-11-06</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Chargers: position change for Mike McDaniel</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxPc2VkRnlOUFd2SzdYa3ZBNXh3UlU1ZGR2eUhCMEF3endGSjlqZW1LaTFRdGVhZnBkUkNSZ0ZSY1RTeVJoMkNYQTlMM0NUaTE5bmNMMERSbTMtYTB1czRteG50b0hkMkwyZHpEUTFDNU5uRnhSRmJuaTB1NE5oV3ZFUERyWUFxSkQtU0VyWVZjaFNrRWhmRnV0S0VqSUR0dEtIMlhaX2lScUU1aFpEeXVkdXRPTS1aRTEzbmRDajZqa2tUelVFTkpXY2otdFRBSzg?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 NBC Sports</span>
+                    <span class="badge-date">2026-11-05</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: As Chargers’ offense struggles, Mike McDaniel will move from the sideline to the booth</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                    <li>🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV1FHcTJDX1BlcUhGR2ZLWU0xQThnSjBkaHROSjlicFBaV01ObktIV3JtdWhhXzNDTnNvUTJ5YkU1TmxBVkk5b1F4eXdMckdUaWZuOXkwaTVQSFZWdzJ5VVhMN1hsbFNZRFR0Z3ZFVDMzSFNIUnYwdXFhTWV1OW53Z3YxMDlnb09tNHhKQlZpaTZRUzZxX0duaUZ0QktIdl9IOTM2MHhURk9MRjJjU3VON1ZuX290UHExQmhwOTdJU3JsT2RWYV9zOXltNlBDeUpXRnduOVpwemROTEZYd0Rv?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 New York Jets</span>
+                    <span class="badge-date">2026-11-18</span>
+                </div>
+
+                <h2 class="news-title-kr">Jets의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: Heading West | Jets Prepare for Third AFC West Matchup in Last Four Weeks, Against Los Angeles Chargers</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Jets의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTWp3MzVIaTFmSlJRM2ZhZHk1cUowQ0Z3N3Njek9OOHlCNG1VSzZrd29GQ210cGtkVjhXODdRNE9MbEZyWUlGQndwWThzRTFEQ2ZZcVZxR2xjZDVVam0yZUNCWEZ3TnFEcWhhMEc0ZnZyUlkyRkp0Vnl6QnBrQlg0bWoxZldodTI5VFNZNGJOVThScFRYUkxESWpPb25ZVnJoLUt2Y0d6eE5Qdw?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Yahoo Sports</span>
+                    <span class="badge-date">2026-11-16</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Los Angeles Chargers Can Make a Statement in Primetime</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQS2ZZWDlhREZ4bFhmcVNBcW1qWVJ3Q0xvUzR5ZU1qVHJHYzZqV1VWeFFDMElaOVFxMTYzRjNlbkxDU0VkVDljNTNYVXhvdkc2TkExM0VwVktBZk56b1NxaWlhZk1LbXdTZFNkMGhUM0xseldWUFZZN1l1ZkJLTDF1Ny00OXNjMm1ZcC1zTFhiZFB5a0U?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="game">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 경기 소식</span>
+                    <span class="badge-source">📰 The Denver Post</span>
+                    <span class="badge-date">2026-11-13</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 Bo Nix, Broncos 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Broncos’ Bo Nix will make ‘Manningcast’ debut Monday for Chargers-Ravens game</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Bo Nix, Broncos 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxQVk1VMURaTTV2ZHcyWmdja0l4MHZOeXMyUHcyVk1ac0tLWVMyTUpMYW93eTVDaEotQXJDNkdZTWZvTmxOS2ViYmt0aW02SmdnaDUyUDRPMFE0TktLSy1pZGJERTZnOW5yZWRzNE94dzF3MThLSGU4cnZPbGVLTzJkdjlual9qUGxMLTVtb3lCdy0?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Baltimore Ravens</span>
+                    <span class="badge-date">2026-11-13</span>
+                </div>
+
+                <h2 class="news-title-kr">Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.</h2>
+                <div class="news-title-en">Original: Five Things to Know About the Los Angeles Chargers</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: Chargers 구단 및 Ravens 관련 최신 뉴스 업데이트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZiVzF4WGJuT0FHdldDOXJLMnYtTk9OTDJqMDJRU2x6dHlGX0pScEE5YmpsZmJWcGI1NlRIYTlZN2xBMHM5NHl4NERNLVVnY1FnVG04OFhDMlRyTFZ0Qkc2OGhySlQ0Tl93NExRZXlTclNEaE5nWS1QNE5zT3FlU2JxMXg3RVI2UHFacWtkRmRfb3JjVmlzODBid1pEdw?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+            <article class="news-card" data-category="general">
+                <div class="card-header-meta">
+                    <span class="badge-tier">📰 일반</span>
+                    <span class="badge-cat">⚡ 팀 소식</span>
+                    <span class="badge-source">📰 Los Angeles Chargers</span>
+                    <span class="badge-date">2026-11-11</span>
+                </div>
+
+                <h2 class="news-title-kr">선수단의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</h2>
+                <div class="news-title-en">Original: Los Angeles Chargers Name Stalwart Law Group Official Law Firm in Multiyear Partnership</div>
+
+                <ul class="news-bullets">
+                    
+                    <li>⚡ **핵심 소식**: 선수단의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.</li>
+                    
+                </ul>
+
+                <div class="card-footer">
+                    <a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPOWg2MUsxc0l4bFItZkdzRjJmVWJkRGJiMnpVNkZDTFFmOTUyYU5zQ3hqbWt4Zlc1SUowTjM3TGZSb0NwS2FHeDlNVXA3S2RJN3J1c1h6cEtGdnlybnZCUTJRcW9NWDBUUlo0VFhpN1BKSEE4Zkl6OTFZdTZTZ2p6ZUlYZGlrZEwzU1hTWGo2SFktQQ?oc=5" target="_blank" rel="noopener noreferrer" class="read-btn">
+                        원문 기사 보기 ↗
+                    </a>
+                </div>
+            </article>
+            
+        </main>
+
+        <footer>
+            <p>⚡ ChargersPulse 2.0 - Automated Los Angeles Chargers Intelligence Reporter</p>
+            <p>데이터 출처: Bolts From The Blue, Yardbarker, ESPN NFL, Google News Search Feeds</p>
+        </footer>
+    </div>
+
+    <script>
+        let currentFilter = 'all';
+
+        function filterCategory(category, element) {
+            currentFilter = category;
+            document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+            element.classList.add('active');
+            applyFilters();
+        }
+
+        function searchArticles() {
+            applyFilters();
+        }
+
+        function applyFilters() {
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            const cards = document.querySelectorAll('.news-card');
+
+            cards.forEach(card => {
+                const category = card.getAttribute('data-category');
+                const text = card.textContent.toLowerCase();
+                
+                const matchesCategory = (currentFilter === 'all' || category === currentFilter);
+                const matchesSearch = text.includes(query);
+
+                if (matchesCategory && matchesSearch) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
