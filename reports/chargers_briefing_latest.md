@@ -1,16 +1,16 @@
 # ⚡ LA Chargers 종합 뉴스 인텔리전스 주간 리포트
-> 📅 **생성 일시:** 2026-12-05 06:10:16 | ⚡ **전수 수집 기사:** 103건 | 🏈 **팀:** Los Angeles Chargers (NFL)
+> 📅 **생성 일시:** 2026-12-06 05:56:27 | ⚡ **전수 수집 기사:** 106건 | 🏈 **팀:** Los Angeles Chargers (NFL)
 
 ## ⚡ 팀 총괄 주간 브리핑 (Executive Summary)
-### ⚡ LA Chargers 주간 인텔리전스 종합 리포트 (총 103건 정밀 분석)
+### ⚡ LA Chargers 주간 인텔리전스 종합 리포트 (총 106건 정밀 분석)
 
 #### 📌 핵심 주요 사항
-- ⚡ **스마트 큐레이션 및 중복 제거**: 총 103건의 언론 기사를 정밀 클러스터링하여 핵심 이슈 위주로 요약했습니다.
+- ⚡ **스마트 큐레이션 및 중복 제거**: 총 106건의 언론 기사를 정밀 클러스터링하여 핵심 이슈 위주로 요약했습니다.
 - 🏈 **매치업 포커스**: 2026 시즌 경기 (상대: Tampa Bay Buccaneers (TB Buccaneers)) (상대: Tampa Bay Buccaneers (TB Buccaneers))
-- 🎯 **집중 조명된 핵심 인물**: Jim Harbaugh (HC)(17건), Justin Herbert (QB)(13건), Mike McDaniel (OC)(13건)
-- 🔥 **헤드라인 키워드**: mike mcdaniel, justin herbert, daiyan henley, yahoo sports
+- 🎯 **집중 조명된 핵심 인물**: Jim Harbaugh (HC)(21건), Justin Herbert (QB)(16건), Mike McDaniel (OC)(14건)
+- 🔥 **헤드라인 키워드**: justin herbert, mike mcdaniel, yahoo sports, daiyan henley
 
-**🔥 실시간 트렌드 키워드:** `#mike mcdaniel`, `#justin herbert`, `#daiyan henley`, `#yahoo sports`, `#omarion hampton`, `#Jim Harbaugh`, `#Justin Herbert`, `#Daiyan Henley`, `#Los Angeles Chargers`, `#Bolts From The Blue`, `#sports`, `#harbaugh`, `#broncos`, `#trade`, `#patriots`, `#mcdaniel`
+**🔥 실시간 트렌드 키워드:** `#justin herbert`, `#mike mcdaniel`, `#yahoo sports`, `#daiyan henley`, `#omarion hampton`, `#Justin Herbert`, `#Jim Harbaugh`, `#Los Angeles Chargers`, `#Daiyan Henley`, `#Yahoo Sports`, `#harbaugh`, `#sports`, `#patriots`, `#herbert`, `#jets`, `#justin`
 
 **📋 부상 및 53인 로스터 동향:** 부상 리포트 공식 테이블(Injury Report Table)에서 상세 출전 상태 및 연습 참가 여부(DNP/LP/FP)를 확인하세요.
 
@@ -25,6 +25,20 @@
 
 ## 🚨 최우선 핵심 뉴스 (Top Priority Highlights)
 
+### [Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.](https://www.yardbarker.com/nfl/articles/patriots_playoff_chances_why_new_england_could_still_miss_out/s1_17702_44670719)
+*중요도: 100점 (🚨 긴급/핵심) | 출처: Yardbarker (LA Chargers Feed)*
+- ⚡ **핵심 소식**: Patriots의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
+
+### [Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdWZMMkxDOERqZGpSZWJocVk2VzYzT09zSkVIdWwtM2R2RXFEMzZySHJXUGV5ZEpCaVlQUE52ZlZsZlVRUWlmNmx2SjFucG1HN1dQRGU2OWQ0MjZXajZZRFZvem5kNzdHVklRc25GR09WUkw3VzJ5TXZlR1JPMExZTURqSXJjaDRBeFlCS0gzQXlyejZPTFAtREZnUnZKVzdXdG1vWWJLaw?oc=5)
+*중요도: 100점 (🚨 긴급/핵심) | 출처: NFL.com*
+- ⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.
+- 🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.
+
+### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://www.boltsfromtheblue.com/los-angeles-chargers-odds/67574/nfl-predictions-chargers-vs-buccaneers-in-week-13)
+*중요도: 100점 (🚨 긴급/핵심) | 출처: Bolts From The Blue (SB Nation)*
+- ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
+- 📋 **선수단 영향**: Justin Herbert (QB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.
+
 ### [Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.](https://www.boltsfromtheblue.com/los-angeles-chargers-news/67545/chargers-buccaneers-game-preview-justin-herbert-bucky-irving-baker-mayfield)
 *중요도: 100점 (🚨 긴급/핵심) | 출처: Bolts From The Blue (SB Nation)*
 - ⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.
@@ -35,26 +49,28 @@
 - ⚡ **핵심 소식**: Justin Herbert의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
 - 📋 **선수단 영향**: Justin Herbert (QB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.
 
-### [선수단의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.](https://www.boltsfromtheblue.com/los-angeles-chargers-news/67547/chargers-buccaneers-game-preview-omarion-hampton-bucky-irving-justin-herbert)
-*중요도: 100점 (🚨 긴급/핵심) | 출처: Bolts From The Blue (SB Nation)*
-- ⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert, Patriots 관련 최신 뉴스 업데이트입니다.
-- 📋 **선수단 영향**: Justin Herbert (QB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.
-
-### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHpsdlNFMlRBeWczXzgtdW1JS0NKVlZEY1FDZlpzYzR2SUlNNTVtRUN3YVpuXzZRUFZXVS10WmZvWXZCckN1ek9tZC1lazZkNGNxZFQwTlVaUlZmaDRfNGFDUkZvYjJBdGNOSXhsUXJkcEQ3cFFrYjBsMWVOd2pCamVjeWRQUWI5WjJLS092Yw?oc=5)
-*중요도: 100점 (🚨 긴급/핵심) | 출처: Yahoo Sports*
-- ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
-- 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
-
-### [Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.](https://www.boltsfromtheblue.com/los-angeles-chargers-news/67476/los-angeles-chargers-news-chargers-bucs-final-score-predictions)
-*중요도: 100점 (🚨 긴급/핵심) | 출처: Bolts From The Blue (SB Nation)*
-- ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
-- 📋 **선수단 영향**: Justin Herbert (QB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.
-
 ---
 
 ## 📰 전체 수집 뉴스 카테고리별 아카이브
 
-### ⚡ 경기 결과 및 프리뷰 소식 (44건)
+### ⚡ 경기 결과 및 프리뷰 소식 (49건)
+
+#### [Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.](https://www.yardbarker.com/nfl/articles/patriots_playoff_chances_why_new_england_could_still_miss_out/s1_17702_44670719) `[점수:100]`
+*출처: Yardbarker (LA Chargers Feed) | 일자: 2026-12-06*
+- **원제:** Patriots Playoff Chances: Why New England Could Still Miss Out
+- ⚡ **핵심 소식**: Patriots의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
+
+#### [Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdWZMMkxDOERqZGpSZWJocVk2VzYzT09zSkVIdWwtM2R2RXFEMzZySHJXUGV5ZEpCaVlQUE52ZlZsZlVRUWlmNmx2SjFucG1HN1dQRGU2OWQ0MjZXajZZRFZvem5kNzdHVklRc25GR09WUkw3VzJ5TXZlR1JPMExZTURqSXJjaDRBeFlCS0gzQXlyejZPTFAtREZnUnZKVzdXdG1vWWJLaw?oc=5) `[점수:100]`
+*출처: NFL.com | 일자: 2026-12-05*
+- **원제:** NFL Network: Justin Herbert clears concussion protocol, will start for Chargers vs. Buccaneers
+- ⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.
+- 🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.
+
+#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://www.boltsfromtheblue.com/los-angeles-chargers-odds/67574/nfl-predictions-chargers-vs-buccaneers-in-week-13) `[점수:100]`
+*출처: Bolts From The Blue (SB Nation) | 일자: 2026-12-05*
+- **원제:** NFL predictions: Chargers vs. Buccaneers in Week 13
+- ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
+- 📋 **선수단 영향**: Justin Herbert (QB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.
 
 #### [Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.](https://www.boltsfromtheblue.com/los-angeles-chargers-news/67545/chargers-buccaneers-game-preview-justin-herbert-bucky-irving-baker-mayfield) `[점수:100]`
 *출처: Bolts From The Blue (SB Nation) | 일자: 2026-12-04*
@@ -92,6 +108,12 @@
 - ⚡ **핵심 소식**: Khalil Mack의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
 - 📋 **선수단 영향**: Bud Dupree (OLB), Khalil Mack (OLB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.
 
+#### [Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjdINmxoRXY2Y0JEYXBaUjUxQkp0dE90bV9TQmRvQThWTjZjRENYTkJ1b3gwanZwbk1OZVp3Y2cxdzAxTHpzSDhIcmFHOFp0VWZmZE1Vbklzd3JReklIWjJZMjBpWk50S19ya0RMLXlFSF93V1ZtZjNBSm16QUV4YmxqUnk1QTZZTF9VWXRIMEJnRmFYVUhEX3VPR1ZkU04t?oc=5) `[점수:100]`
+*출처: Sports Illustrated | 일자: 2026-12-01*
+- **원제:** The Patriots Give Harbaugh, McDaniel More to Think About After Embarrassing Loss
+- ⚡ **핵심 소식**: Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.
+- 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
+
 #### [Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.](https://news.google.com/rss/articles/CBMizgFBVV95cUxOc1RGdHAzcWFwMzc0UjVkNTlPMkR5NDhDOHRyakVVd3l4Y3A2Z0pCNkxxTjBRUGNSU2lwdkRHaGs2ZHRwaDdNX1phQzR1Y0hobUJmSmQzLTVieGpCVXZncktpbkQySDFFNEpTNzFyQkloVWhzZDU3aDktN0h5Vno0TU9jZVVOVDJFWmpQck5kR1dMTVlmZFRCUlBSTGp3TkZhNDdzSDNEOEg3OWRpQm9xNUhjb1dReHdVX3ZzbDJ4Y1gwcGVmV19CLXpsQkhiUQ?oc=5) `[점수:100]`
 *출처: Bolts From The Blue | 일자: 2026-11-29*
 - **원제:** Chargers-Patriots Game Recap: D.J. Uiagalelei, Bolts flounder in loss to New England
@@ -102,29 +124,9 @@
 - **원제:** Chargers vs. Raiders Game Recap: Self-inflicted wounds, lack of discipline lead Bolts to 0-2 start
 - ⚡ **핵심 소식**: Chargers와 Raiders의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. 선수단의 실전 경기력 점검이 이루어졌습니다.
 
-#### [Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMElkYXpiU0h2Wk1RZkE5NW41UGxCZTA0YnFLb09ZaDZJLXdvUk14WEJlOThTd0RkX0VFc1FzbkZMNTBsZ2tZaURJV3pCdXBveTdEdlRMaGNlMmJmV25WOUhsVlVWNGE0R216SE1YTXE0YUZLeFhHWHBiRXRWNDAwcFpZTzY1TUkxY1dtd0NEN2tWbUVrOVBEUy1YSDIydXdDM1pENUdtaWg4TEhmd2ZLcDB5VDNoSGQ4RHc0eS10WTNpVEQtQVZfckJJc1RyTGIxMmFpSWotOA?oc=5) `[점수:100]`
-*출처: Bolts From The Blue | 일자: 2026-11-29*
-- **원제:** Chargers-Seahawks Game Recap: Bolts show life, lose to Seattle in penalty-filled contest
-- ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
-
 #### [Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.](https://news.google.com/rss/articles/CBMiywFBVV95cUxNd25UY0ZoWUdWbDBQVjk5RXNsWWR4bndiVjdCQ255VTVkczFULXZIZXJnMjBFcmdpUkwtTzRRMGNsM09vdHh2YWZLRlA0d3l4bmt4a2daeEdTMnRNWUxvTzRId3hJSlBJdXhqaG1NM0U4MEdsY2pkbjI5N1haOWpSam9kMGExT3FMdzl0R3ZCM2VaMkxUYXRSbm1WQjJaRjlja1N1bzZtSGgxNTJaOTVkSGVHb0dmOVhtd1dETDFfSHRVWmlGMUdnc2x2WQ?oc=5) `[점수:100]`
 *출처: Bolts From The Blue | 일자: 2026-11-29*
 - **원제:** Chargers-Texans Game Recap: Bolts pummeled at home during night honoring team legends
-- ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
-
-#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://www.boltsfromtheblue.com/los-angeles-chargers-news/67519/chargers-confidence-reacts-sn-nation-justin-herbert-jim-harbaugh) `[점수:95]`
-*출처: Bolts From The Blue (SB Nation) | 일자: 2026-12-03*
-- **원제:** Chargers Poll: Week 13 confidence check-in
-- ⚡ **핵심 소식**: Chargers 구단 및 Ravens 관련 최신 뉴스 업데이트입니다.
-
-#### [Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBONnJlcENwQ2VlOG1JMWcyaXN3bUtTZUF1VXBWMVVHeDdEU2llSEUxRnI2X1VnSUpQRVNyRzlYamh0NUlRSDBzNzlUckVpU3E5V3ZodWpCSUhqS28?oc=5) `[점수:95]`
-*출처: ESPN | 일자: 2026-11-30*
-- **원제:** Patriots 35-10 Chargers (Nov 29, 2026) Game Recap
-- ⚡ **핵심 소식**: Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.
-
-#### [Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZEdjUTRXakxHNmhleHplbU9ZSGJwdHRGcC1UWUY5Sy1JX3k1d2Nrd0g0WmhWVE5IYzNaMkwzMzVxMU00R1dJZFRGMzQzN05Mdi1pRDNnanRWUW9ndVRQLXdzOWFzQk9NMGJJM2FnTTRnRTVZenlRYkU2cUx5VzRWRHVMNFJoWERfZzE2bm5tTFFLbUhqalRuczVRMWoxenlOVDQyaWg2TDlzUld1UDFBXzB3Y01yYXZRLVdpUk96VjNMS1NSUkViZjdKOTdPbERvMDJoWG5mVzNJR2FaMHc?oc=5) `[점수:95]`
-*출처: Pats Pulpit | 일자: 2026-11-29*
-- **원제:** Patriots vs. Chargers recap: Rhamondre Stevenson puts on show in 35-10 win
 - ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
 
 #### [Chargers와 Rams의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Rams의 실전 경기력 점검이 이루어졌습니다.](https://news.google.com/rss/articles/CBMiygFBVV95cUxPYzdPRDVzNVY2Smt2SzVnNUthT3M3d2oxMHhUcDljTzBDdF81VDlIYlpMQmY4bmZBZ0lkc2tSMlE0bFRjWHVjQldEXzV2VWRjV3M5eUJ6aTFuTk81a2pqb2N2enY1cmxfV1lXa2k5RjA1UWNFa1hDbnpTR2NCdU42MGF2X19HalQ5SDcycUFIWTI2cGlfWUl5SXRFV0dvMmo5bm56ejVLUWVDSDVRdDVhRWc4YlNmVUtyTXJDS05qR1JzT0VmdkctcTN3?oc=5) `[점수:95]`
@@ -143,16 +145,20 @@
 - ⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert, Patriots 관련 최신 뉴스 업데이트입니다.
 - 🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.
 
-#### [Mike McDaniel의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTkcwZFlRV2owWDVBUGdFdzVmVEoyaDdwN190eU9MT3hXSFFpbTdSdTR6NzRFdGpFTVRCRW5qSXpwQWZQWl9LX1NkX0dXM0QyWk9MdzJNVGNLa0gySmM5cklReVVpVmFaOTJhN1NoRFRtMUFISFBRaXBUdVJGcWZTNVdsOF83NUc0NjUw?oc=5) `[점수:80]`
-*출처: Los Angeles Chargers | 일자: 2026-12-03*
-- **원제:** Press Conference: Mike McDaniel on DJ Uiagalelei’s First Start and the Growth of the Run Game
-- ⚡ **핵심 소식**: Mike McDaniel의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
-- 📋 **선수단 영향**: Mike McDaniel (OC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.
+#### [Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcEV0Q0VxMFdqV3RyZTVGYWRlekplQmpaazJndFRITzMxUnhRNE9BeUpINy12d0xyODBPc05YVHp5cWdVV0VXY21HdnV5Q3UzQXJhdm9tLTdtdXJXVXVqNi01azNxX212cS1rTUhDb2t0VWMzRHlHSG5YTjBadWNJWjhTdWYzenFSQWpzaA?oc=5) `[점수:85]`
+*출처: Yahoo Sports | 일자: 2026-11-30*
+- **원제:** Los Angeles Chargers news: Bolts earn failing grade in loss to Patriots
+- ⚡ **핵심 소식**: Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.
 
-#### [Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jc2p6bTQ2ek1zc0N1dkx3Q1lPNU4xa2RSc015R0JNdXJ6SnVYeGlrVXVrdW84TFBOOUdka2xRbTB5d2lmV1dobGg5OFpidl9JVTZVeUNtalMtNXFGVFptemEwczI1VTZW?oc=5) `[점수:80]`
-*출처: Los Angeles Chargers | 일자: 2026-11-30*
-- **원제:** Game Recap: Chargers Fall to New England in Week 12 Home Game
+#### [Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZEdjUTRXakxHNmhleHplbU9ZSGJwdHRGcC1UWUY5Sy1JX3k1d2Nrd0g0WmhWVE5IYzNaMkwzMzVxMU00R1dJZFRGMzQzN05Mdi1pRDNnanRWUW9ndVRQLXdzOWFzQk9NMGJJM2FnTTRnRTVZenlRYkU2cUx5VzRWRHVMNFJoWERfZzE2bm5tTFFLbUhqalRuczVRMWoxenlOVDQyaWg2TDlzUld1UDFBXzB3Y01yYXZRLVdpUk96VjNMS1NSUkViZjdKOTdPbERvMDJoWG5mVzNJR2FaMHc?oc=5) `[점수:85]`
+*출처: Pats Pulpit | 일자: 2026-11-29*
+- **원제:** Patriots vs. Chargers recap: Rhamondre Stevenson puts on show in 35-10 win
 - ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
+
+#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://www.boltsfromtheblue.com/los-angeles-chargers-news/67519/chargers-confidence-reacts-sn-nation-justin-herbert-jim-harbaugh) `[점수:80]`
+*출처: Bolts From The Blue (SB Nation) | 일자: 2026-12-03*
+- **원제:** Chargers Poll: Week 13 confidence check-in
+- ⚡ **핵심 소식**: Chargers 구단 및 Ravens 관련 최신 뉴스 업데이트입니다.
 
 #### [Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiggFBVV95cUxPY0Z6bUtQdHJFQWN4bmNXUm5sZ0drcldfUElPTVZNem05dUVOUzV2bmJoMEFWYUlOVUt6UFNKZ2txMVMyRHVNSTVmYlJya09JM0FyVG1ialZPekZNZjdaSlpmT2J4cHVNaU5xdFdFdTdodmFaeGlMczBMbHVpNmhFaUhR?oc=5) `[점수:80]`
 *출처: Los Angeles Chargers | 일자: 2026-11-29*
@@ -160,30 +166,30 @@
 - ⚡ **핵심 소식**: Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.
 - 🏈 **주요 인물**: Tuli Tuipulotu (OLB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.
 
+#### [Chargers의 프리시즌 경기 일정 및 팀 훈련 준비 소식입니다.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY0N0VHFQRUpUMXpGRGpWMDlfVHJXTm1OUFhlSHh0bWRkdE5tMldpQ2V1Y0V4N3Jpd2UtVWItTWpVTy1QMVRuUlBrMzExdlBpVVlqdlFjRDZCQmVSX09jaW04OWZaSmtkQl96azItRHIwNVJGUTU3MjJoUmxyemV5djdpbFZHQmZHR1dEYk5LUlQ0alJISXlTVmF6b3N5c3k5eWQtalpsMmswcDFxLTQ4bU55MzZqWFBqSkxj?oc=5) `[점수:75]`
+*출처: Los Angeles Times | 일자: 2026-12-05*
+- **원제:** Chargers vs. Buccaneers: How to watch, start time, odds and prediction
+- ⚡ **핵심 소식**: Chargers의 프리시즌 경기 일정 및 팀 훈련 준비 소식입니다.
+
+#### [Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTkk3eUp2ZjdUUjVEY2xPTlZTejg4OW1tY1lIdzFab3EyY1FQOXZYUnlVczAxcmpTY2xyVFg1VEdfTWtmaHo0Ul9lckJDZXd0NGlkNFM4akppOG5kR21WbHQycjZTLXpJckNsZlBMb3FpdUltRzZIUk4xbnd2WmpDMkZEcUNNZ3FCQjBrOEZaMmJVRmVRbTlYSmlsYktKV3lPQk5LZDdvSUI?oc=5) `[점수:75]`
+*출처: The Sporting Tribune | 일자: 2026-12-05*
+- **원제:** Denver Broncos vs Los Angeles Chargers 1/10/2027, 12:00:00 AM | The Sporting Tribune | Next Is Now
+- ⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.
+
 #### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNWENxdFNIN2JWRUlEMC1YX0JqYUtYb2xrVTY2UXpyTU5BVW5Bd3pqZ0lGVElTNGZqeWhrZlRpaEtSdmdGa3VFTUdNVllsYVU0NV9yR01ZQW1kZjRGektvUVF6YzhRNmZaNUFwN1ZSSHN4eGZjNTFac2lnUjJDY3NrQmF3NnBRWGtCUnR5TUhzVkVxQnNxYVIw?oc=5) `[점수:75]`
 *출처: Tampa Bay Buccaneers | 일자: 2026-12-04*
 - **원제:** Buccaneers to Host Los Angeles Chargers in Week 13 Creamsicle Game
 - ⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.
 
-#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmRJV0luR0U4b052alk5RmRkOUlGcTNTSEN5TEEzSXRLSUpTWjRzUkNBOEt5Z2N5M0ppYU5SQzBob01QbUdlV2NxN05jSHcyT2wyRFJXN3loaUdBT28wbHJhYXd2RHdNb1BJWDZta0xPbmMtLXh2ZEwyelJUSGlEUDZnWkg?oc=5) `[점수:75]`
-*출처: Los Angeles Chargers | 일자: 2026-12-04*
-- **원제:** 5 Final Thoughts Ahead of Chargers-Buccaneers in Week 13
-- ⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.
-
-#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcm91T0ljRTd4RzJUTUhvaVZCSkh4Y1B5LW9UNVk4ZzBhZFV0WjNXQ245ZGJnVXg5eWlzZ0FZS1lIWWZ4M0pEeC0tbUhsNGlDNzZHTVMyV0xYOXd5WjNLa2dLZlhnOEtLaWxSYVlBRGJMQ25vUVg3MFZSdEVZOTBlRW5Iamw?oc=5) `[점수:75]`
-*출처: Los Angeles Chargers | 일자: 2026-12-04*
-- **원제:** 3 Chargers Players to Watch Against Buccaneers in Week 13
-- ⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.
-
-#### [Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOZW0yNk01VDZYb3I3X0NuYjN0ZzViN25jZk9INXVPcEVtMHpzY0NETFdsUWhnMVJaZm9WbGRGUy1wMEN6czlOTTFMTTdvRFozOE9ZcXNmaDZNNUwzSVRaMnQ4STI1MlZreE04anFRX1ZtbENtSThuQXROOUVRdFZ0eGFNNXQ4UQ?oc=5) `[점수:75]`
-*출처: New England Patriots | 일자: 2026-11-30*
-- **원제:** Patriots at Chargers Full Highlights | NFL Week 12
-- ⚡ **핵심 소식**: Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.
-
 #### [Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSU9yWFRPbmpDei1nb3M2N0dQX2x1X2N1U3ZzeHo3SHFFTHhJTWYxYUtGZ3BYd3JBZlIwZHkyTG9pSEZpeGJmV252QloxOXNWQUVoT3ZWR1h2bzdFWkFJVmk1eWZmMlBjNnR1em9FU214ZDNpY3FSVjY2bXFNUXZtMGptclU4U1JLQmFMUw?oc=5) `[점수:75]`
 *출처: Los Angeles Chargers | 일자: 2026-11-30*
 - **원제:** 5 Takeaways: Chargers Reach Final Third of Season After Loss to Patriots
 - ⚡ **핵심 소식**: Chargers와 Patriots의 경기 결과 분석 및 주요 플레이 하이라이트 소식입니다. Patriots의 실전 경기력 점검이 이루어졌습니다.
+
+#### [Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMidEFVX3lxTFA4b1FhZ3lGdUllcWhLbHZBWHAwWW8zSk9TNTBBc0xfdWgtaHhVUlpNSkpwMW5VTEdWR3gzWWh5Tndidm84MV9FM0JzUDhKdG9VVGlhT25QSG5NWUNFVEkyNnhSUC1pal9hMDdWTUFXZ1VlUDNU?oc=5) `[점수:75]`
+*출처: NFL.com | 일자: 2026-11-30*
+- **원제:** New England Patriots vs. Los Angeles Chargers highlights | Week 12
+- ⚡ **핵심 소식**: Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.
 
 #### [Chargers 구단 및 Mike McDaniel, Omarion Hampton 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNV3hYLWpxY1Vld2ZwN0taeGlxbU8xdEd2ZmRfV3FWSFMtZF80ams0Nm80UTNwUzBoY3VISzlteXFXTTJYbk4xNG1lNkZuSTJodGxOS1hTSThZUmhucTdiUkxxZ3R6TWxsaFlwVmQzV0xjOUxqYkVWMUgyUHZsS2tiRUFOanlRanQ4djVrZ1RwVjRQWVF6U3VrT09WRmY1TWc?oc=5) `[점수:70]`
 *출처: Sports Illustrated | 일자: 2026-12-01*
@@ -196,6 +202,17 @@
 - **원제:** Chargers vs. Jets Injury Report: McConkey Among 5 Questionable; Henley Ruled Out in Week 11
 - ⚡ **핵심 소식**: Jets의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
 - 📋 **선수단 영향**: Ladd McConkey (WR)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.
+
+#### [Mike McDaniel의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTkcwZFlRV2owWDVBUGdFdzVmVEoyaDdwN190eU9MT3hXSFFpbTdSdTR6NzRFdGpFTVRCRW5qSXpwQWZQWl9LX1NkX0dXM0QyWk9MdzJNVGNLa0gySmM5cklReVVpVmFaOTJhN1NoRFRtMUFISFBRaXBUdVJGcWZTNVdsOF83NUc0NjUw?oc=5) `[점수:65]`
+*출처: Los Angeles Chargers | 일자: 2026-12-03*
+- **원제:** Press Conference: Mike McDaniel on DJ Uiagalelei’s First Start and the Growth of the Run Game
+- ⚡ **핵심 소식**: Mike McDaniel의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
+- 📋 **선수단 영향**: Mike McDaniel (OC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.
+
+#### [Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KbDVlNXJYejc0RnhXaGw1ajdwOVNNeG8zWlM5T29LQVlTNlZjYVQ3cF9iTGlVQ1dEd1ZHcGtsa2pxbWtPMldMc3k4R1BJeGhDbUFoT2RlOGxqQQ?oc=5) `[점수:65]`
+*출처: ESPN India | 일자: 2026-11-22*
+- **원제:** Jets 27-24 Chargers (23 Nov, 2026) Game Recap
+- ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
 
 #### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RTmQ5clhrNzNLdXVMb0VBZk1MYVRTMlhkQlI4M0R2ZDFGWGxGSV9MU296SFRHQUhkbUpxdmVseXhsT04yN2RQdnAxWTNtajZnUWtFOXdxb2kyWWJFSGoyWXI5SQ?oc=5) `[점수:60]`
 *출처: Los Angeles Chargers | 일자: 2026-12-01*
@@ -213,20 +230,30 @@
 - ⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel, Patriots 관련 최신 뉴스 업데이트입니다.
 - 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
 
-#### [Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOcHRmVzhQZVJsXzFCS1NwZ0Vjc3Y0S3RwdUVtWF85OU4zWjZHaWRFZ1ktejFMQkEwdTFJYW5ra0Y4eUNGZ1p5ZTNOSGM1Q1ZnNmpkQ25TLXIybWtKZzZjdTlHaThvRlI1b2V2enUwUE9zbFVZR202eUZHT1BjcE5QSnQybFYxc2c?oc=5) `[점수:50]`
-*출처: Yahoo Sports | 일자: 2026-11-23*
-- **원제:** Los Angeles Chargers news: Bolts earn ‘B’ grade despite loss to Jets
+#### [Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9SRDNNOVJ0WkVBZDd5Q0JDZE9oZFJISVJpMVlYNmo1ektSTnBWS1hWejdmRE51NTB2bjdGVDM5VFBRbGJ1Mzl1d0FURTlLcXFobWtxM3hnaW5ldGFTMFBPOEFSNA?oc=5) `[점수:50]`
+*출처: Los Angeles Chargers | 일자: 2026-11-22*
+- **원제:** Game Recap: Chargers Drop Home Game to Jets in Week 11
 - ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
 
-#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGs3enBsekEySTVETGpfTTREcnRkeU54VFpMQ1BLbl9EWUNUanEwbUxVSGN5eG5aWUhsVzdya05tOE5HX0pjTGR4NmFQeWhLY2pXQ2FMeXVaTDhqUGRaQVlEMndiYjR0TVpGcUZNemJYM2swYlNabEd5bUJaU1hXUUdlbkxpcE4xSW1V?oc=5) `[점수:45]`
-*출처: New England Patriots | 일자: 2026-12-01*
-- **원제:** Mic'd Up: DeMario Douglas vs. the Los Angeles Chargers
-- ⚡ **핵심 소식**: Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.
+#### [Chargers 구단 및 Jets 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMimwFBVV95cUxOYVBBUWMzOWhRSkx5RDB1ekFaekJPLWRTRkptQmN6SS1QajFpbkh3cnJKLVNyWklVN3FpM0ZnX0pvdVhfQzE4TzFVdkFyYl9MR1hIaHBlclZBbzZiUXJna0J2ZlRfRDhhbFJ4MExIWXh1M2pWaHkxRWxieTV0MUtTQS1QWmdJTUU3UmZUVXMtMWRWWURWcHdsZFBjRQ?oc=5) `[점수:40]`
+*출처: Sports Illustrated | 일자: 2026-11-22*
+- **원제:** Chargers Free Agent Bust Finally Benched Heading Into Week 11 Jets Matchup
+- ⚡ **핵심 소식**: Chargers 구단 및 Jets 관련 최신 뉴스 업데이트입니다.
 
 #### [Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.](https://news.google.com/rss/articles/CBMiekFVX3lxTFBFY0lUUzNjMks1cGo1cGVjUV91S1BfeFlUNWlRSFhXaktITnUtWFhyVTZHaDBFQllGUUI1X3djZ0dKZTN4OHdDbDhORUVocnA5T2w2TUg1a09hYTA4ZVhQTWI2Y1lRSjJmS1d6YW80NnlfY09WbEJkdUdB?oc=5) `[점수:40]`
 *출처: Los Angeles Chargers | 일자: 2026-11-16*
 - **원제:** Game Recap: Chargers Force Late Turnover to Secure 1st Victory in Week 10 Over Baltimore
 - ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
+
+#### [Chargers 구단 및 Jets 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSTlnaE43c3Zya292X2JuTWd6QUkxV1IzRVhXMThUa181d3kwY19BaWNpUUcxQUYybHNMbDBHVTFlaDJzTjdSdTE5VUZCTTU2cXphdUZnNm5kY05mWHNERDh6dnZacEZrMHBsbnlTZlc1T0JSQlFXb0JvTThwb2pEYm5TUXlCSEl6R19lSFVaemJxMTU4UmZYaGNlX2Z1N3lyT3BUVkJKUXdQcHRxS1VHMVF2TmI5YlNJek9sNWFCaXBFZ285eDhZSEJFNHlmdmJCYVNtUFVnU2pxTkR5ZDN2MUNpLVJSUQ?oc=5) `[점수:35]`
+*출처: New York Jets | 일자: 2026-11-22*
+- **원제:** Jets-Chargers Highlight | Breece Hall Hauls in Pass from Geno Smith & Sneaks Inside Pylon for 7-Yard Touchdown
+- ⚡ **핵심 소식**: Chargers 구단 및 Jets 관련 최신 뉴스 업데이트입니다.
+
+#### [Chargers 구단 및 Jets 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMifkFVX3lxTE1LY21PRHljU2ktQlhXRHZLN1d0S05QRHRfbVl1YS1Hd25ybzlXMUZVMkNGdW5XSElaS3VqeGtEVXNxWjlxRk93LWdTWlE3TmU1NGJzaHpxOGZWek5yZ0RSMjA4d2ZpWmhyV3E5YzJabDNfbFcwOXpUWmJ2ZWg5Zw?oc=5) `[점수:35]`
+*출처: Yahoo Sports | 일자: 2026-11-22*
+- **원제:** New York Jets vs Los Angeles Chargers: Omar Cooper Jr headlines Jets’ inactives
+- ⚡ **핵심 소식**: Chargers 구단 및 Jets 관련 최신 뉴스 업데이트입니다.
 
 #### [Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNkwwclkxMEEwbHhjOHlMaWV1aU1oM3JaR0ZidlpJVUE5b1lJbzFYVVB5V0d1RFRUMmQydnN3NTZzN2NuNVk1UjlLT0pHejRIbFRIeFB0cHNzc3VBamE1amJCTG5FS0ZUVzU0ZFBlRXpLRkQxRDFOcElZTkFUbW5TUjEtcTdlZExoYUxSOE1zVE1ncXZlQ1VWQ3FlaDN1TktYZHVOek9MQXYyTkN6MmxXTWwzampKZ2RsaWRJd3d6X2ZxQk0?oc=5) `[점수:35]`
 *출처: Denver Sports 104.3 The Fan | 일자: 2026-11-17*
@@ -248,6 +275,11 @@
 - **원제:** 5 Takeaways: Chargers Remain Winless at Halfway Point of Season After Loss to Houston
 - ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
 
+#### [Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmhUUUFUMEl0c01CMlRvWFlrbFltZEIyeDY5Y1hxdkRSb25lUzFpakdXb2F3NHpWN2Vhd29lVzBQcFRDSEF0bEh0NEdBZWtQNTdEYlVnSEREbDd6TG1heFZ3d3N0RHRudXQ2a00xX2JsMjVHY1FydEVoemxLbFhWMVN0dXB3WTlXdmtBdmNFb3Q?oc=5) `[점수:30]`
+*출처: New England Patriots | 일자: 2026-11-27*
+- **원제:** Expert Predictions: Week 12 Picks for Patriots at Chargers
+- ⚡ **핵심 소식**: Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.
+
 #### [Chargers 구단 및 Ravens 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDVvUTRZaVBIVFhJT3hMcUJXemxkQlhaOS1EUUEyTzdhc000X2YtSmtzQjJSQVlsZDJ3SXNvOXZ0UTItdWQtQVJYOXd3X0dEWVRWRk9lSjZZSnNKTTlySVdCQmNnU0huMzhZSk5sMjBlYm9EVTd1aEs1NldiZjhyUnRPWmxmZ0E?oc=5) `[점수:30]`
 *출처: NFL.com | 일자: 2026-11-17*
 - **원제:** Game Highlights: Los Angeles Chargers vs. Baltimore Ravens | Week 10
@@ -259,38 +291,32 @@
 - ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
 - 🏈 **주요 인물**: Omarion Hampton (RB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.
 
-#### [Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPUmhUUUFUMEl0c01CMlRvWFlrbFltZEIyeDY5Y1hxdkRSb25lUzFpakdXb2F3NHpWN2Vhd29lVzBQcFRDSEF0bEh0NEdBZWtQNTdEYlVnSEREbDd6TG1heFZ3d3N0RHRudXQ2a00xX2JsMjVHY1FydEVoemxLbFhWMVN0dXB3WTlXdmtBdmNFb3Q?oc=5) `[점수:25]`
-*출처: New England Patriots | 일자: 2026-11-27*
-- **원제:** Expert Predictions: Week 12 Picks for Patriots at Chargers
-- ⚡ **핵심 소식**: Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.
+#### [Chargers 구단 및 Ravens 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOc2s2UE11SU5IYTVpcmt5RmRsMDczNldKNzlKNnlsUnhCdXBFdmNNdUVvaUFYWU5zVDBxUFV4Wld4V3lkV2xSaUdzVjJkdFdnbEd4Zjh2bzk3ZUJLNmZSQkVoRG5sYW5OSnhfbUVsbXUxNkhyRFRSNG1VVEFnOFpOT004aXk5QmlJcnVGN0RMcHk?oc=5) `[점수:30]`
+*출처: Baltimore Ravens | 일자: 2026-11-14*
+- **원제:** Ravens Rule Out Jaylinn Hawkins for ‘Monday Night Football’ | Who’s Playing, Who’s Not vs. Chargers
+- ⚡ **핵심 소식**: Chargers 구단 및 Ravens 관련 최신 뉴스 업데이트입니다.
 
-#### [Broncos와의 프리시즌 경기 일정, 중계 안내 및 주요 관전 포인트 소식입니다.](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTHlwZU5KZmhSWi01Z1Jkb090UjNEeUkyby1ZWjUzQ3ZXa2hiX2ExOXM1cXVCSWFkMWpVbDBrYTFDY2tvakljbXAyR3FUcGpCSWZuSE0yLXlwd2RDOF95dUF0SkdLeEJtWVlQVlZCRVAwekFQUEZNVGRYaXBFVHdQcnJiTjZHc3FuMmJNcGUwSm1fMzlveUppYXJESnRfS0FzZkVoNmxBUDd2d0VlN3BOS1l0NE1xc0UyQVlHY3lINUN5R0tRNjVMcUJCTTI?oc=5) `[점수:20]`
+#### [Broncos와의 프리시즌 경기 일정, 중계 안내 및 주요 관전 포인트 소식입니다.](https://news.google.com/rss/articles/CBMizAFBVV95cUxPTHlwZU5KZmhSWi01Z1Jkb090UjNEeUkyby1ZWjUzQ3ZXa2hiX2ExOXM1cXVCSWFkMWpVbDBrYTFDY2tvakljbXAyR3FUcGpCSWZuSE0yLXlwd2RDOF95dUF0SkdLeEJtWVlQVlZCRVAwekFQUEZNVGRYaXBFVHdQcnJiTjZHc3FuMmJNcGUwSm1fMzlveUppYXJESnRfS0FzZkVoNmxBUDd2d0VlN3BOS1l0NE1xc0UyQVlHY3lINUN5R0tRNjVMcUJCTTI?oc=5) `[점수:25]`
 *출처: Broncos Wire | 일자: 2026-11-27*
 - **원제:** Denver Broncos schedule: Dates, times and TV info for every game
 - ⚡ **핵심 소식**: Broncos와의 프리시즌 경기 일정, 중계 안내 및 주요 관전 포인트 소식입니다.
 
-#### [Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxONlYzbi04Zzhwa2hXT1pYbTFxT2RWN0hEalB4U0VCZEpDeHU2Y1BMOFdQcGo1RTlDTFpHYzRaaGdPM19IbEpUT1owN2NaZFVDeWRsQjRqQjF6QldyZjIwUHR0Mm12M21Dc0hxV21hS3gyVXQ4Tml2c0VyN2lWVzZsNE52d1B3Ti1lbGowMDFiSEk?oc=5) `[점수:15]`
+#### [Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxONlYzbi04Zzhwa2hXT1pYbTFxT2RWN0hEalB4U0VCZEpDeHU2Y1BMOFdQcGo1RTlDTFpHYzRaaGdPM19IbEpUT1owN2NaZFVDeWRsQjRqQjF6QldyZjIwUHR0Mm12M21Dc0hxV21hS3gyVXQ4Tml2c0VyN2lWVzZsNE52d1B3Ti1lbGowMDFiSEk?oc=5) `[점수:25]`
 *출처: AP News | 일자: 2026-11-20*
 - **원제:** Reeling Jets head to LA to face Chargers, who are coming off their first win of the season
 - ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
 
-#### [Chargers 구단 및 Dolphins 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0JkRzhJdU4tUXJJTndUbXpwSzFmLU8yanM1SkdISjZ0eUhFMEVVSUhXMGYtWHE0Ym1XTG1aT1AwWXA5WExEWVVIaU5ob1NnNzdrSE1xblRWNG9EaVFxWXBMeDJGRUZ1bE10YVZPbWVPRFhITXBaU1cyVnNfUG4zc0VRa2tTVFJ2OUVPNQ?oc=5) `[점수:15]`
-*출처: Yahoo Sports | 일자: 2026-11-17*
-- **원제:** McDaniel Hot Seat, Dolphins Injuries Define Rough NFL Week
-- ⚡ **핵심 소식**: Chargers 구단 및 Dolphins 관련 최신 뉴스 업데이트입니다.
-- 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
+#### [Chargers 구단 및 Jets 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1QyYnp3ZG9nV3F4UHRUMnoybVFPZG1TazdCdDE0ekpvTldIYjBpQ2ZfYWl2bnlxWlF6NlhtMk8zbUpWbC1fd1hfZnZGUmZpVjUwaGRDcVVOZ0pjbVpROHdPbUgxRmRiVEFtcXE1X1YzN1h0SFVjdjZpMXhZRWZIdmp2YmVwejBpWmppM1E0NF9sdl9VYzFFZ0dQd1ZjdlBhTjRZVnF5RzI1VUtzOG5Jamtia1BrVVk3TWxTYk44b0dGOTk2MTFGVG1TZVR6U2JI?oc=5) `[점수:20]`
+*출처: azcentral.com and The Arizona Republic | 일자: 2026-11-19*
+- **원제:** Chargers vs Jets predictions, picks, odds for NFL Week 11 game Sunday
+- ⚡ **핵심 소식**: Chargers 구단 및 Jets 관련 최신 뉴스 업데이트입니다.
 
-#### [Chargers 구단 및 Ravens 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZl9IOVJuQm5VLUI5Z1lCcmhXZnRkOUlxaFRzaU5FQmF4U1V2dFBhaVIzN1BwZm9DMjAyc0Q4X3psUnV5UlFBQVRRTk5nT2FlX3RHNlNjNUVJeGpBOFo3TVpqRXRFUUFmcWpv?oc=5) `[점수:15]`
-*출처: Los Angeles Chargers | 일자: 2026-11-16*
-- **원제:** Chargers-Ravens Week 10 Inactives: Njoku & Perryman Active Against Baltimore
-- ⚡ **핵심 소식**: Chargers 구단 및 Ravens 관련 최신 뉴스 업데이트입니다.
+#### [Chargers의 프리시즌 경기 일정 및 팀 훈련 준비 소식입니다.](https://news.google.com/rss/articles/CBMirgFBVV95cUxPRWpCUGdkWDFLXzM3cmpNSXA2TkFmdGdaNTdZVkQ0ZjBGblZSUUUtbENwanNmbDdfbTdIOHRjY3VkRk1hTC1YX01YLVREVE04ZjkwS1RYT09NRktINVR2WFJxVDRpV2puaDNnU19HR3Qzd2xGWkFZSTBwRFRJSDk4cTVWcGNidERlZlJhSWxzRDRnWm92WGFaWm9MOGpWa2JqbzV4YkVscXVmSFNWY1E?oc=5) `[점수:10]`
+*출처: FOX Sports | 일자: 2026-11-16*
+- **원제:** How to Watch Chargers vs. Ravens: TV Channel, Live Stream, Time
+- ⚡ **핵심 소식**: Chargers의 프리시즌 경기 일정 및 팀 훈련 준비 소식입니다.
 
-#### [Chargers 구단 및 Bo Nix, Broncos 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQVk1VMURaTTV2ZHcyWmdja0l4MHZOeXMyUHcyVk1ac0tLWVMyTUpMYW93eTVDaEotQXJDNkdZTWZvTmxOS2ViYmt0aW02SmdnaDUyUDRPMFE0TktLSy1pZGJERTZnOW5yZWRzNE94dzF3MThLSGU4cnZPbGVLTzJkdjlual9qUGxMLTVtb3lCdy0?oc=5) `[점수:15]`
-*출처: The Denver Post | 일자: 2026-11-13*
-- **원제:** Broncos’ Bo Nix will make ‘Manningcast’ debut Monday for Chargers-Ravens game
-- ⚡ **핵심 소식**: Chargers 구단 및 Bo Nix, Broncos 관련 최신 뉴스 업데이트입니다.
-
-### 📋 부상 및 로스터 변동 리포트 (6건)
+### 📋 부상 및 로스터 변동 리포트 (7건)
 
 #### [Chargers의 53인 최종 로스터 진입 경쟁 및 Justin Herbert의 계약/영입 관련 최신 소식입니다.](https://news.google.com/rss/articles/CBMirAFBVV95cUxOc1ZIXzRYYzUwWTg1ZEVPOGNUcjZQV0k5c3cwdTdENGR4YlZLQm1URERmeVpDLXVwR2dxOWdWTGZ1LS0xOVd3QTFHc0FOZGNSZklOeC1yTF83N1hBQnIyQ3dXUm1zLUJwaHdFNTd0MGVDbHZzOFl4THRTS1J3YlZvTEJ6aGkxU1FfVWZFVHFVcEF6MjdKSzJzdU1ORE5LazF0eDh4TWtwVk1jQ0hN?oc=5) `[점수:100]`
 *출처: Sports Illustrated | 일자: 2026-12-01*
@@ -298,10 +324,17 @@
 - ⚡ **핵심 소식**: Chargers의 53인 최종 로스터 진입 경쟁 및 Justin Herbert의 계약/영입 관련 최신 소식입니다.
 - 📋 **로스터 분석**: Justin Herbert (QB) 관련 뎁스 차트 변동으로 팀 전력 구성에 변화가 생겼습니다.
 
-#### [Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVnlLRGZMRjhMMDNGUXo3SThlNk1yUVp6WlcycWdKS0U1eEQ1NDFwVnFlTElBeFBfZG04MFRiR0V3Uk52OHRCeXBZb3dZT3QxQ2NfTVM3NHlCUVZKZFBRbnQyaFlKNmZhZmxEeGhEdFZreEJDZklscGxOQjlCYVJNaWJraXk4QnJraWYtbnlvWUVNWDBiM3BDUlg1SXNtUVYwUUJqU3pwTTZEdWszdTEwSERfNzdhRk9KclBMaVpJVjZadmhianN4TlF0X3diNEZaV1lvUHRDSkZib2NPQk5tVVUtT0ZNNTRTQ0E?oc=5) `[점수:70]`
-*출처: NBC Sports | 일자: 2026-11-21*
-- **원제:** Daiyan Henley being out with a knee injury changes nothing about the failed trade to Broncos
-- ⚡ **핵심 소식**: Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
+#### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUs3cnV5Z0c1Z1dQQU9UZ1Y4LTJ0YWFPWWVuLWMtRXRnSTNwSGNlZVU4bUlHNWVSdWE5ZGJTbDBabzd0M1ZWZGxGaE9ka0pmVTlOQ2hpQXVKZHVRYWdPakNfV2V2cjBOU3BMNXdVRDZKV1JlelJ4dFdsb0VZWHMtQWRZOE1RQXROTUIzaWZSc0EzVmpuS3gzX3JLdDZqV3lUdWl4Ng?oc=5) `[점수:70]`
+*출처: The New York Times | 일자: 2026-11-28*
+- **원제:** Chargers’ Jim Harbaugh calls out Broncos for failed Daiyan Henley trade - The Athletic
+- ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
+- 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
+
+#### [Chargers 구단 및 Justin Herbert, Patriots 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiugFBVV95cUxPeWxVRHhIejVRaHFjRWE5ZURudG4tczRLb2tKNXlNWUJXSmp5Y05PLVNtdU01YWZCZVlCN0RDc215VW1wYWp4TGZ0c1oxazVKMllqYTB6TU5WU3kxdjBBXzI4dXRZNlp5ZnR3QmJOelpOUXc1VTlCN01RY21XRm1NcjZiQ3dpWXRFWHExWDYyNzNGNkJRclRvb016N0QtampWdGFOSlZ3STNGMkQxc3VBWDRkUFVRZ2pRdlE?oc=5) `[점수:65]`
+*출처: Los Angeles Times | 일자: 2026-11-27*
+- **원제:** Justin Herbert remains in concussion protocol, will not play against Patriots
+- ⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert, Patriots 관련 최신 뉴스 업데이트입니다.
+- 🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.
 
 #### [Chargers 구단 및 Justin Herbert, Jets 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiugFBVV95cUxNbEtHakZsY0ZRNnZieU1Vd1V2RG9HUDJuQndTN3JRYzJkYUZqcVhISVVjR2JUU25za0hVekRXUmloM1VJdkxKd2hRRjdIOHZnbEM3LXpFU1JUOEx3d0h1YzRxWTRlZDctbnBWZzUtZ1VsUVZ2c094YVNTMFh1ZkZueF9XcUdIZElaTlEyU3VTeGZaN3hWdF9RNHhlaEstNlZqSERrSWt6cGEwejNyYW9SanppTjRmY3gtM1E?oc=5) `[점수:65]`
 *출처: Los Angeles Times | 일자: 2026-11-22*
@@ -315,30 +348,23 @@
 - ⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel, Omarion Hampton 관련 최신 뉴스 업데이트입니다.
 - 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
 
+#### [Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVnlLRGZMRjhMMDNGUXo3SThlNk1yUVp6WlcycWdKS0U1eEQ1NDFwVnFlTElBeFBfZG04MFRiR0V3Uk52OHRCeXBZb3dZT3QxQ2NfTVM3NHlCUVZKZFBRbnQyaFlKNmZhZmxEeGhEdFZreEJDZklscGxOQjlCYVJNaWJraXk4QnJraWYtbnlvWUVNWDBiM3BDUlg1SXNtUVYwUUJqU3pwTTZEdWszdTEwSERfNzdhRk9KclBMaVpJVjZadmhianN4TlF0X3diNEZaV1lvUHRDSkZib2NPQk5tVVUtT0ZNNTRTQ0E?oc=5) `[점수:55]`
+*출처: NBC Sports | 일자: 2026-11-21*
+- **원제:** Daiyan Henley being out with a knee injury changes nothing about the failed trade to Broncos
+- ⚡ **핵심 소식**: Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
+
 #### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdm1MeVJnTk9ELVYzbDlPQjRBVG9JanByT2ZHMldmQXExTjZOTDkwbW5POGJ5LVcxdzd3NkhjMjBVLTR2cFpQb1dsT3B6MTdGc3pwNDNXRnFSTE9mVDRYcGV2R2U0QTRDZEZnX3RYc1VYWHR5SVJnZHNldXNtc0lDaTVMc1I1RWV4ZU5lamZMdHVFM2x1QXFpdmZ4MXdkUjRjMGs3Rzd3SEIzYmVJbUhsaE9iZ3kyU2g4UnEtUDhYYjdJNFZMMUUzcQ?oc=5) `[점수:55]`
 *출처: Fox News | 일자: 2026-11-12*
 - **원제:** Chargers coach Jim Harbaugh tees off on Broncos for backing out of trade post deadline: 'Bad precedent'
 - ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
 - 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
 
-#### [Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQendMZy1XUzF6NXJCUDBWQ25rOGc5NUtLT3A5RVM4NzFsNHlOQnJadW1saU1tYmJxS1ZQSTI1M1BmRzcwU0FnbUtvcGViY0Q1U1d6cW9icVhTQ0pvT2N1dktHTl9aU2NtZFBqQTJwSjg5Y3hvdUU1ZlZvTWxJX3MyeDJQamktdVB2Z2tCMk0tdk95dmV5M1dTamItYw?oc=5) `[점수:55]`
-*출처: ESPN | 일자: 2026-11-12*
-- **원제:** Sources: Broncos-Chargers trade nixed due to concerns over Daiyan Henley's knee
-- ⚡ **핵심 소식**: Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
+### 🎯 선수 계약 및 영입/트레이드 (8건)
 
-### 🎯 선수 계약 및 영입/트레이드 (13건)
-
-#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://www.boltsfromtheblue.com/los-angeles-chargers-news/67474/los-angeles-chargers-news-tuli-tuipulotu-top-2027-free-agents) `[점수:80]`
-*출처: Bolts From The Blue (SB Nation) | 일자: 2026-12-02*
-- **원제:** Los Angeles Chargers news: Tuli Tuipulotu ranked among top 10 2027 free agents
-- ⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.
-- 📋 **선수단 영향**: Tuli Tuipulotu (OLB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.
-
-#### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNWVDY0VWN2FuSTVKWkNPNjVtM3h6OEhEZk5BTGhFSW9FZjlLSWl4NnB6aTdNV3d1RDJPeVlyeFk3VWxIbVNHemdoeE50dlI0VHJWSmpkRzhTaU1HUUJHd2ZFa0lmRkFZSk9XczhWMjE0RTcwaWNkN0hqUVNwU1V6WmVsWm9BQQ?oc=5) `[점수:60]`
-*출처: Yahoo Sports | 일자: 2026-11-13*
-- **원제:** Chargers’ Jim Harbaugh Goes Off on Broncos After Trade Falls Through
-- ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
-- 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
+#### [Chargers의 53인 최종 로스터 진입 경쟁 및 선수단의 계약/영입 관련 최신 소식입니다.](https://news.google.com/rss/articles/CBMickFVX3lxTE55c1JYQjhmdXEzRk85NkRVRm5FckF1LXlzWnRjNk1tYWV4V0FSdURWT1Q1WUJSWmdUeVA2UnUzY0hTaDh3QW5NS2ZYRHhkSVFXU1RUZU14WG9MZUNNMXh5bFRQTjdHU0NzaWo4dmR5TWZ0QQ?oc=5) `[점수:95]`
+*출처: Los Angeles Chargers | 일자: 2026-12-05*
+- **원제:** Los Angeles Chargers Sign Theo Wease to Active Roster
+- ⚡ **핵심 소식**: Chargers의 53인 최종 로스터 진입 경쟁 및 선수단의 계약/영입 관련 최신 소식입니다.
 
 #### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOY2ZPWG1INFNHd21BZFl0alBxTWl6LWdnR3phdldXUlpfRlR6Q1RJbF8tQzI4XzNUdjR6UFpJdkg5aXZxb3pwY1FHRnlYR0FzUEE2eHdSNVVndUQ1S2lCZGt3T0pyOHJXT3BQd2xjdE9qQ0pNN2lGZlZCdUdfYlFNRmptNXRtQnRrLWhuSVZfcUxEWEJPUzRv?oc=5) `[점수:55]`
 *출처: CBS Sports | 일자: 2026-11-16*
@@ -358,47 +384,27 @@
 - ⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert, Rams 관련 최신 뉴스 업데이트입니다.
 - 🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.
 
-#### [Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQbHdyYzR3Vno3bG9icTNKNmVLWHJEU1VOQm1Hb1puOFZBdE5Tek9UNWVkVXZZcWNJbDlpa005ZHBacmRzeXRUVkx1M1E4TkI2R0JUVkp3UWNwRlNTQUN3OHY1anhOdGd1bzI2ZEtjRHg3M1JLU05xLWZmWEQ5cE9hc1JIVnBHR0xoTVI4WkkwMjR2d241WWhKUlQxa3NGczE5RDNWNDdzYjMwZ21fNGc?oc=5) `[점수:50]`
-*출처: Sports Illustrated | 일자: 2026-11-13*
-- **원제:** Broncos Fire Back at Chargers' Accusations Over Failed Daiyan Henley Trade
-- ⚡ **핵심 소식**: Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
+#### [Chargers의 53인 최종 로스터 진입 경쟁 및 선수단의 계약/영입 관련 최신 소식입니다.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQekwzMlFHcTc4WmJCdng4bzZxQzRocEVvV0tVZnhWSkxRSEFTVl9uTjlUd3AySUJDZ0pfSkFBUDBzWnE4TFJZQzhvTmY1dl92Sm95R1pBZmFoRDQ4OG4zMzZwU1RvallFZ2M0Qkl6NGd3QTBaRUh2UHczSUZQV3VvS2thNA?oc=5) `[점수:50]`
+*출처: Los Angeles Chargers | 일자: 2026-11-26*
+- **원제:** Los Angeles Chargers Sign Quarterback Jake Browning to Active Roster
+- ⚡ **핵심 소식**: Chargers의 53인 최종 로스터 진입 경쟁 및 선수단의 계약/영입 관련 최신 소식입니다.
 
 #### [Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRWlad214eElGUHliTVRlcGt2V28tT2o2UThWTjBtN1o5UXlNVklsVXNBRzFtVVBtazVDSHVzMzhOZlY4UWJVekVGSDJ0RUF5a21XUWNSQkhuMDlETGFzdTNPaGRtV1pVNHBhVWxQSnp3QW5Oa3dGeGx2YUplRE1kY0R1QTBwMTJlNzJ2eVBR?oc=5) `[점수:50]`
 *출처: Yahoo Sports | 일자: 2026-11-13*
 - **원제:** Did the Broncos use a loophole in failed Chargers trade?
 - ⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.
 
-#### [Chargers의 53인 최종 로스터 진입 경쟁 및 선수단의 계약/영입 관련 최신 소식입니다.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQekwzMlFHcTc4WmJCdng4bzZxQzRocEVvV0tVZnhWSkxRSEFTVl9uTjlUd3AySUJDZ0pfSkFBUDBzWnE4TFJZQzhvTmY1dl92Sm95R1pBZmFoRDQ4OG4zMzZwU1RvallFZ2M0Qkl6NGd3QTBaRUh2UHczSUZQV3VvS2thNA?oc=5) `[점수:45]`
-*출처: Los Angeles Chargers | 일자: 2026-11-26*
-- **원제:** Los Angeles Chargers Sign Quarterback Jake Browning to Active Roster
-- ⚡ **핵심 소식**: Chargers의 53인 최종 로스터 진입 경쟁 및 선수단의 계약/영입 관련 최신 소식입니다.
-
-#### [Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOS0UxVlBCY19veThuUExqeHl2QmJRaDJJdElTNmJVSk1wcDU4UWFZMlZ1cWpkN0xDdU9qWF8zZExrdF9xeXdZTWNSR1VyVlZidnRKRm1ldjNiTWhTUFpubkphM3pidWxFSkZxREpzZzBqeld5NHNUYkdpZDRHd1ZIOVRaWFFWdmZIMUo3ajRhbWEwU0h4R1VLNzZ6SEpheml1QzVv?oc=5) `[점수:45]`
-*출처: The New York Times | 일자: 2026-11-17*
-- **원제:** Sean Payton: Broncos used ‘no loophole’ in failed Daiyan Henley trade with Chargers - The Athletic
-- ⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.
-
-#### [Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOSS1oaTVxb2pMUnpRNldkSlBJd0xMRGhpbkhMdVdzUldpMXJia3cxaGcxcFNHa3dFZDF2dWxSRERWVmpFU0Q2V29MVFB0MXdxV3N0LU1FSm9YdXpVX1hnYnd1VWRxVGh5UzRiQ1U0Rm0zWUttVXJveGE0anFtNmc0b2lqVDZrZkEtdjFnYWd3ak5oVThOY3lZblRWRmJXXzg?oc=5) `[점수:45]`
-*출처: The New York Times | 일자: 2026-11-17*
-- **원제:** What I’m hearing about Chargers-Broncos trade bitterness, why Jonathan Taylor stayed
-- ⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.
-
-#### [Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcUVPTGZsYTAzYnF3Uy11WFVUeWw5U0NvT09TRnpYTm5YS2w4UmkzenUwOF9OUjlfZWJHSERmNzNCaDNzOVBUQ3hhY1gxVWdDOGxpVTlPTVdTbllRa0Q1Tl9KNkFoaDU4cG93T3BLOGM5UzY1QzJ2TVp1UFJxTERJQi1KVG9nMUpWTVRIb2NxT1dNZVJvcFM1U3UzQk1peFJYN0lreERmdFdpZmFqQzlJQ1BTcDdTZlJhcnpBMGlsU0JHTEhZbTlReGVXc0VmSXVrUlhtcA?oc=5) `[점수:45]`
-*출처: Bleacher Report | 일자: 2026-11-14*
-- **원제:** Shades of Maxx Crosby, Inside Broncos-Chargers Failed Daiyan Henley Trade Detailed in New NFL Rumors
-- ⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.
+#### [Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPazREeHJoeVBET3lqUWhVT0lFeHRENzRINWJyNUc3WUJfVEstWF8zSG52QUtSa25lTDVJRmVXaVRJbDdpYnFveGVIWnFWRENJYUExdDZDV0lnbXNWLTVmOEQtQU16VjViSEk1enoyc3ZmZ0dIOGQtQS1COTd5c2ZIb01Cb3dROWo0djlJ?oc=5) `[점수:45]`
+*출처: DNVR | 일자: 2026-11-16*
+- **원제:** Sean Payton addresses the failed Daiyan Henley trade between the Denver Broncos and Los Angeles Chargers for the first time
+- ⚡ **핵심 소식**: Broncos의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
 
 #### [Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQRDg2NU1ZcVpzSk9RWWJURWVJd0ZHa2VpUmhIVXBzRUNUaVI0LVVzNTFkTnVlMmpKdmRIRHdlUHZuX05GbmlGX3RfMWYxblNnNmJxVkFubGNEbTI2Y29yWGRCaUdmSUlQZ3I3eUNVV0VQUmpnYm1YdVM3aUpfTTlGdk8tdkwwN1hobEQ5anVxc2t3X21GNkQtX3Zpd3p6UkpkdUE?oc=5) `[점수:40]`
 *출처: Annenberg Media | 일자: 2026-11-16*
 - **원제:** Broncos reverse course on proposed trade with Chargers
 - ⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.
 
-#### [Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjFqLW1fLXYzR3J2ajdtVk5qdEFLN1pNR1RPTzhFRnhQQjl0dVpQUDhKcGpPUFFZN3ZVNmg0Y1ZlUUlXOXRsNWt4WG9UU3NIbHlVc2pud043eE9xVzlVdGpNUFpjQnY2SzduR3lyV2o0WHdQRmp0V0V5SEJZYks0Qk13?oc=5) `[점수:40]`
-*출처: The Denver Post | 일자: 2026-11-13*
-- **원제:** How the Broncos-Chargers trade of Daiyan Henley fell apart after his physical
-- ⚡ **핵심 소식**: Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.
-
-### 🎙️ 감독 및 선수 주요 인터뷰 (20건)
+### 🎙️ 감독 및 선수 주요 인터뷰 (23건)
 
 #### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHpsdlNFMlRBeWczXzgtdW1JS0NKVlZEY1FDZlpzYzR2SUlNNTVtRUN3YVpuXzZRUFZXVS10WmZvWXZCckN1ek9tZC1lazZkNGNxZFQwTlVaUlZmaDRfNGFDUkZvYjJBdGNOSXhsUXJkcEQ3cFFrYjBsMWVOd2pCamVjeWRQUWI5WjJLS092Yw?oc=5) `[점수:100]`
 *출처: Yahoo Sports | 일자: 2026-12-04*
@@ -412,6 +418,18 @@
 - ⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.
 - 📋 **선수단 영향**: Justin Herbert (QB)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.
 
+#### [Jim Harbaugh의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYjNMSWZuNDE3SDVYNEMydHZuVlNjMDJSZk5qWWE1VkFSUzUtSkpDUmgzdU5EODd0QTllS1ZuQXJlWnNKbnRweXUtMVdOampzX1hoOEljbVFRMkNBcDFuWkhybXZ3am03VVVOTHprWE4wMzF2RTRFV3I1dENiOVhYQ3MxUi1zU0dsTGlDSXRSZkhyZFlq?oc=5) `[점수:90]`
+*출처: Yahoo Sports | 일자: 2026-12-05*
+- **원제:** Chargers Face Harsh Financial Reality If They Do Decide to Fire Jim Harbaugh
+- ⚡ **핵심 소식**: Jim Harbaugh의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
+- 📋 **선수단 영향**: Jim Harbaugh (HC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.
+
+#### [Chargers 구단 및 Mike McDaniel, Colts 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHZuVDk1LWF3WUFRMUZHbXl5U0RfaHc2QmRaRVUyYW5XUENfWmlaQ1oyelp0UW01M3diY2U2dk1UUjJTeGNhamhoMTJTQWZDZXZocGJqWG5TNVl1dVNuVzcwYndXd0lOQUJObnBaMS1zai1jaUx6aE9ZVXBIZW1oVF82YzQxYTRNU0VSUzV5N2REblZ6RlJSUA?oc=5) `[점수:75]`
+*출처: Yahoo Sports | 일자: 2026-12-03*
+- **원제:** Colts Coach Mentioned as Possible Candidate to Replace Mike McDaniel as Chargers OC in 2027
+- ⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel, Colts 관련 최신 뉴스 업데이트입니다.
+- 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
+
 #### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTnF3NDV1OUtDcHdQZVFaeHhBWThLZF9CUGthLXlyakNEYzZWOFc0bmI4SFY5bnNuWWZVMVV1RkRTVXd3Q3dLeDF1OC1la3VpSlZPQVN4Z3pid21rVnF5Q3RKQnZ3MlM4cGZJTnR0LWYydDFTTldKQWZfd1BVSl9oY2FxQXlSY2dic1Q0YnA2Q3JOeXRFVVZDNnhR?oc=5) `[점수:75]`
 *출처: Sports Illustrated | 일자: 2026-11-29*
 - **원제:** Chargers’ Jim Harbaugh Breaks Silence as NFL’s Biggest Hot Seat Gets Worse
@@ -424,10 +442,11 @@
 - ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
 - 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
 
-#### [Chargers 구단 및 Greg Roman 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZjdjWW1xVTc4WTI2R1JkdGZEMy1fX0J1YWdxeVhXUDh0RUwwRWtCWkZXdFZMa3EyTVdnaDdtQUJwN2xocE9Ha05tbHh4ZkNOMnZwZ2w0bXRHa0ZHeHZWTThuRmNPOTVUVVNRLS1nWHRVQmdXWmY0eFViY205UENFa0psQW85TlpnR3d3b2FwMl93OEtGbEhINmVYOGU0M3JrbkhjLVl2ZjVDUVRld0dtWXRnbmR4dl9tbkhmZnQzcmRPbkpVd1phSTR1UQ?oc=5) `[점수:65]`
-*출처: Chargers Wire | 일자: 2026-12-04*
-- **원제:** Former Chargers coach blasts decision to move off of Greg Roman
-- ⚡ **핵심 소식**: Greg Roman의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
+#### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNaTduR0Z3RDRVTDhpcm5SaHhfcF9SN29zdEVQbUNVSl9fV01mNmdwMXM4bXJ3M20tcmowdTAzNDZacnhXeHgyZ0tibDdkUG9JZWRnMGV6dGpQTkxUVS1vb3lQMmNsaGU0TGhVSFp1RzNxSGV3RmpPTXdJZ2pfQWE3VnlyRjNXMnF4WmgydGExVVh0aDJWVnc?oc=5) `[점수:70]`
+*출처: Yahoo Sports | 일자: 2026-12-01*
+- **원제:** Jim Harbaugh Breaking Personal Records on the Chargers, but for all the Wrong Reasons
+- ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
+- 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
 
 #### [Chargers 구단 및 Dolphins 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGNwUERKWHo2VVc0bVNSNkFlWlRkVG4ySUdzN3dwSWNfa1BrM1RMWmRGOUR0T0Q5U1RtVnpBdUdMdzBBbWJBWlhkMkk4akhkYU5Md2NEbUlQTnZSbjdBZUpSUWsxODJyVld6bWhoSzlGMTFOSmNjemtDbFFPbnRZOE5ERlNEMTJ0WllZU20tTQ?oc=5) `[점수:60]`
 *출처: Yahoo Sports | 일자: 2026-12-02*
@@ -446,25 +465,36 @@
 - ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
 - 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
 
+#### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZnZxT1o5T19waHNmM0h3bXctcGNtV3F3SG5GZm9MbTVaTTdDemNCc3N1R0JweDdHMVVHdXhsVHh4SHo5RjMxbW9lOTJOanVoY1lxT1VSY0RURnZHc0xSMTdySmU5QXJzMEhTVTFnYVNhMk9BOS1sNjdXNU9jOS1TQjJUcGZtaVF6cU5aUUU4RQ?oc=5) `[점수:55]`
+*출처: Yahoo Sports | 일자: 2026-11-24*
+- **원제:** Jim Harbaugh Admits Chargers Made Mistake With Omarion Hampton
+- ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
+- 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
+
+#### [Chargers 구단 및 Greg Roman 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiywFBVV95cUxNZjdjWW1xVTc4WTI2R1JkdGZEMy1fX0J1YWdxeVhXUDh0RUwwRWtCWkZXdFZMa3EyTVdnaDdtQUJwN2xocE9Ha05tbHh4ZkNOMnZwZ2w0bXRHa0ZHeHZWTThuRmNPOTVUVVNRLS1nWHRVQmdXWmY0eFViY205UENFa0psQW85TlpnR3d3b2FwMl93OEtGbEhINmVYOGU0M3JrbkhjLVl2ZjVDUVRld0dtWXRnbmR4dl9tbkhmZnQzcmRPbkpVd1phSTR1UQ?oc=5) `[점수:50]`
+*출처: Chargers Wire | 일자: 2026-12-04*
+- **원제:** Former Chargers coach blasts decision to move on from Greg Roman
+- ⚡ **핵심 소식**: Greg Roman의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
+
 #### [Chargers 구단 및 Justin Herbert, Ravens 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQMUlIMVdoLXc3MXVsZ0tHNjZGX3psai01OFRzTTVtc2tyN2FmSmk4ZkNnTlRhRmp3QUxlaVFDVVU0REk5TVdzZGJiVnNNMHhsSVVUaWVMU3NnbmtJZXNrejc2UHdlSU9NWGpHWHRjci1tVGV0dnpxclZ3MGFPN2FYYVFPbEFsSkl5UEE?oc=5) `[점수:50]`
 *출처: ESPN | 일자: 2026-11-16*
 - **원제:** Justin Herbert, defense help lift Chargers past Ravens on MNF
 - ⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert, Ravens 관련 최신 뉴스 업데이트입니다.
 - 🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.
 
-#### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTHJZREJoMC1iMWN5YnJRTmZjVTNxVnN2UDU2ZmphTklqTC1QcmxXeTBfN2pKOVJGNXVkQk82aFI4MGtTUk1ld1Z4aVdkdUFvTmh0SHE3YXAwYVIwSEhweHJBbllLMDJvd3lRVzNlWW82SGl1aU5UU0QweTBkQWJtTDBDWDQxZjVaR0dJ?oc=5) `[점수:40]`
+#### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTHJZREJoMC1iMWN5YnJRTmZjVTNxVnN2UDU2ZmphTklqTC1QcmxXeTBfN2pKOVJGNXVkQk82aFI4MGtTUk1ld1Z4aVdkdUFvTmh0SHE3YXAwYVIwSEhweHJBbllLMDJvd3lRVzNlWW82SGl1aU5UU0QweTBkQWJtTDBDWDQxZjVaR0dJ?oc=5) `[점수:45]`
 *출처: Yahoo Sports | 일자: 2026-11-25*
 - **원제:** Chargers HC Jim Harbaugh Makes Public Comment About His Job Security
 - ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
 - 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
 
-#### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYXIyU3hzRGVLMVhRR1RLSWhrUTU2cy1qVnZqTnlLZVFGNFpwd0F4TG5RVzFWWTRaclpaMXhYbFlGdVFxV0JoeDg1MnlEenM3ZGJSamlFeUdkd242NXFEaDA1WWdUbGFEbDhRWWpoM2NyZnNYWmFvVkhyMlR2NDRqZDVUQW9FX2QzWU5Damx3bE9ya1lFVVpSa1podnFHbEtwdTREMzhTSGt1U2gxZ09ZZlg1SGF4aGFZN1V3UEs3YVZBR2VEUUF0bmI5Z0JzcmdKSzNCY0FaOHJ3ZGZoNXhlQnNnLUs?oc=5) `[점수:40]`
+#### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYXIyU3hzRGVLMVhRR1RLSWhrUTU2cy1qVnZqTnlLZVFGNFpwd0F4TG5RVzFWWTRaclpaMXhYbFlGdVFxV0JoeDg1MnlEenM3ZGJSamlFeUdkd242NXFEaDA1WWdUbGFEbDhRWWpoM2NyZnNYWmFvVkhyMlR2NDRqZDVUQW9FX2QzWU5Damx3bE9ya1lFVVpSa1podnFHbEtwdTREMzhTSGt1U2gxZ09ZZlg1SGF4aGFZN1V3UEs3YVZBR2VEUUF0bmI5Z0JzcmdKSzNCY0FaOHJ3ZGZoNXhlQnNnLUs?oc=5) `[점수:45]`
 *출처: NBC Sports | 일자: 2026-11-24*
 - **원제:** As Chargers struggle, Jim Harbaugh's answer on defensive playcalling raises more questions
 - ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
 - 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
 
-#### [Jim Harbaugh의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZG5RaUhPemNadXVzUktMVmVZSU8yV1JSekZTWHlYQkFpV1QtdUcxU3hxdUIyQVBYT1JBSmNFRUlqcGFTSExHa29VSlhPYndZQ1VkT0FlVEdVOFp2T3RLc3RMU0JCM3drNGR1TGNuODkyN1NxZlo3c2tRMEo0bXJjbEE2dy1vU0k?oc=5) `[점수:40]`
+#### [Jim Harbaugh의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZG5RaUhPemNadXVzUktMVmVZSU8yV1JSekZTWHlYQkFpV1QtdUcxU3hxdUIyQVBYT1JBSmNFRUlqcGFTSExHa29VSlhPYndZQ1VkT0FlVEdVOFp2T3RLc3RMU0JCM3drNGR1TGNuODkyN1NxZlo3c2tRMEo0bXJjbEE2dy1vU0k?oc=5) `[점수:45]`
 *출처: Yahoo Sports | 일자: 2026-11-23*
 - **원제:** Chargers' Jim Harbaugh Just Made the Best Case for His Own Firing Yet
 - ⚡ **핵심 소식**: Jim Harbaugh의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
@@ -476,9 +506,9 @@
 - ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
 - 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
 
-#### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZzJKUXdjNGE1T2ppZWxpYktuMG5fdkxhazlxRW45UjFNS0NwSjVERTVRTmFyTlA5SWxHdjFQbFg2eURuM0UwbUFaR1RqMzlidzdrdjI2Slk2c1hBTXNNMnZFQldLakR4QVVTamgtRU93OVRkOFRGWmlGeFJFbUZBWA?oc=5) `[점수:40]`
-*출처: Yahoo Sports | 일자: 2026-11-19*
-- **원제:** Is Jim Harbaugh On the Hot Seat Amid Chargers’ Abysmal Season?
+#### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMijAFBVV95cUxORGNCOUpycHVnYTdZeUJFRHRxSmQ1Qm5tNW1tNUl4TDIxVzJMbk9iZU9ubUV1SkNLRjRVbFNyU2NtbW5uVU84VlJuV1M5WjgzYkhaaE96TnJ0Ulp1V25tTkR3WHB4VmlRNzdhb1NRc1NZQ01DQUEzSTFLVFlFVEVYOFdSNzNKRW5lUzRKNA?oc=5) `[점수:40]`
+*출처: Yahoo Sports | 일자: 2026-11-16*
+- **원제:** Broncos’ Sean Payton issues response after Jim Harbaugh’s accusation
 - ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
 - 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
 
@@ -487,6 +517,12 @@
 - **원제:** Neighbor calls LAPD to home of Madison Beer, Chargers QB Justin Herbert
 - ⚡ **핵심 소식**: Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.
 - 🏈 **주요 인물**: Justin Herbert (QB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.
+
+#### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQZzJKUXdjNGE1T2ppZWxpYktuMG5fdkxhazlxRW45UjFNS0NwSjVERTVRTmFyTlA5SWxHdjFQbFg2eURuM0UwbUFaR1RqMzlidzdrdjI2Slk2c1hBTXNNMnZFQldLakR4QVVTamgtRU93OVRkOFRGWmlGeFJFbUZBWA?oc=5) `[점수:35]`
+*출처: Yahoo Sports | 일자: 2026-11-19*
+- **원제:** Is Jim Harbaugh On the Hot Seat Amid Chargers’ Abysmal Season?
+- ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
+- 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
 
 #### [Chargers 구단 및 Justin Herbert 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnFuMjlPLTQ4cjdwaGJqR1hTMm85RGpxMXN1ZzNPQnNSSXFsQWllc0swclFSeUVueWhjcktnM1Bub0I4U2VZVTQzR1d4cEJLV093Wk9IUHBKMDVoa3VBVUw5ZWJhVWtGejFfTTVMVzhzMkh0dVVYdHdHUTV3QkgtX0RhdE9wVGFUb2ZWT0t5U3Q2OGZlVFkyeW9fTHpweWRtQldkUHgtOEYxbl9xcGhITVcxcnN6UQ?oc=5) `[점수:35]`
 *출처: Los Angeles Times | 일자: 2026-11-08*
@@ -500,31 +536,25 @@
 - ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
 - 📋 **로스터 분석**: Jim Harbaugh (HC) 관련 뎁스 차트 변동으로 팀 전력 구성에 변화가 생겼습니다.
 
-#### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMiekFVX3lxTE5kaWJPTVUwN3g2TThoNjN5dHlGTVpsbjhWYVFCZnFFY21fVmFIZ0RGcW5BME1UMURVbl9FUHE2cUZuZGczaVhkYVdRMEEwTUdidDFBMkwwNTZpRWlKOUloaWNJWUdGcVNPZFFaYUlnMzc0OEtmVmVGd3Nn?oc=5) `[점수:25]`
-*출처: Yahoo Sports | 일자: 2026-11-17*
-- **원제:** Jim Harbaugh asks 1-8 Chargers who has it better than them
-- ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
-- 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
-
 #### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3RfYkVCSkk4REtiR0NKakNUMkMwcnBKSEtidUx4X0RXU29QZndWLUU2SFFhNWJEb0Fab1N2SDc2ZU1PdTdqaHdFZGJ6TzgxTzY2RDJSeWh4bmdXckJOMnNWQlpFM2lCY0ZKVjBPQUI4UDktRVpnNEc0VGlwcUg2SFNJZzlHaWVKV0ZLWHhwZjVLcWk3?oc=5) `[점수:20]`
 *출처: Casino.org | 일자: 2026-11-18*
 - **원제:** NFL Insider Jason La Canfora: Jim Harbaugh Could Walk Away From LA Chargers
 - ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
 - 🏈 **전술 관전 포인트**: Jim Harbaugh 감독 및 코칭스태프의 피지컬 중심 미식축구 철학이 반영된 행보입니다.
 
-#### [Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMixgFBVV95cUxOVEJpeE8tQmxYMVkyWnE3SFJYck9Dblh6NEhGMHNYUHpDRndweTB6RloyOHVxbS1VM3d3R3V0ckQwckJZaVlGbFlNMHBtSGNpOVA4Z2VnQW5oRG5jNENiRjJMaGZuYUhjLWtzUFBIc1FWbE5TVzJOZ2s2SWhKU283YXhZM2RnRUxqeDE1RmVTWGZYemF4N0k4M0VXdi1JaTM1TV8zXzJEQnJzejFkU1dLRWZvYkM4cDhwUlppWkswb0ZhTV94VlE?oc=5) `[점수:20]`
-*출처: Fox News | 일자: 2026-11-05*
-- **원제:** Chargers coach Mike McDaniel makes major change to try and spark offense amid dreadful start to season
-- ⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.
-- 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
-
-### ⚡ 팀 일반 소식 (20건)
+### ⚡ 팀 일반 소식 (19건)
 
 #### [Mike McDaniel의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPbkR2NzNBWkE3LUFWM3lUeU9YWWo1RzFjNlVVekY0Q0U2bGE1TnIxTDUzWi1JYUdlRVBER2JKSEc1RTI5ZGpkX1FjQi1zVXk4dHhxa0R0LUpXTkZWTVMxRkl1WWhkVDRJVXpCSV9VMEhsb1FvbENJYjdvOEVpdTloYUlQODIxTlJDZGl0RXlRWE0?oc=5) `[점수:85]`
 *출처: Sports Illustrated | 일자: 2026-12-05*
 - **원제:** How Realistic is a Chargers, Mike McDaniel Firing During or After Season?
 - ⚡ **핵심 소식**: Mike McDaniel의 부상 상태 업데이트 및 향후 출전 가능 여부에 대한 팀 공식 리포트입니다.
 - 📋 **선수단 영향**: Mike McDaniel (OC)의 부상 경과 및 훈련 소화 여부가 주간 라인업 구성의 핵심 변수로 작용합니다.
+
+#### [Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZWNHaHdubEYtMVo0dm1VMHdNOHRPZ004WmdxSmpnQzlYcVN6bzhKSlZmZ2FjXzQ5V0dBa0FMSEtrLUVLemFtbmVWb2E4U2ExLUlYbGdnSVpzbFlCQV9tMDRYZG5HWnJ4RHYyMDJ1cl8tYm5GaFYzUVdKMG1GYlgtaURHc1l0Q2Jzcm5jVDRLUEM?oc=5) `[점수:70]`
+*출처: Yahoo Sports | 일자: 2026-12-02*
+- **원제:** Tua Tagovailoa Clears Waivers As Mike McDaniel Faces Quarterback Crisis
+- ⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.
+- 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
 
 #### [Chargers 구단 및 Broncos 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGV2U3prQ2xOZWh1dTEwM21mS3BPNlVoUG5ka3BFX2dXSWtJdF9ERlNGVDhYYXRITVlGa2NpRExrVnBPc195MkpjS0dTT25HRW9PdUVEeGR4b2R4aUpISTBiSGFUMWptVml0dnlqT0ZPaXd6WnFiLWF1ZERlMXZXRGpmbEwzZDEyOFNfQkVrSG4wYmJYWFlpUmdR?oc=5) `[점수:70]`
 *출처: Sports Illustrated | 일자: 2026-11-29*
@@ -536,14 +566,9 @@
 - **원제:** How Chargers QB DJ Uiagalelei is Preparing for 1st Career NFL Start Against the Patriots
 - ⚡ **핵심 소식**: Chargers 구단 및 Patriots 관련 최신 뉴스 업데이트입니다.
 
-#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMicEFVX3lxTE1MYUdnd1pxWFdDVzVUNzhXYi03dGVRNGE1djNQeW50dTJlQUlKWVh4N2l2Tm82NlFHS1RUMXVWWkV3aTdHUmdWVXgtTzlrdTlRNVBwYmtMTWRoR2czZ1Z6WDcwV2lXRnhsWXNkVUdTc18?oc=5) `[점수:45]`
+#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNMjh4MXY2YmpvbFVzRXA0Vmtkb0pVUkV6LXlNQ1M5V09hT1FfZFAxVDkxcVFYRnpLU0VLMFJTcEsyd1JWOEp4S3lxQjRwLWhkcFNRbE4tQ1NGazVPd1JlRmNsRFlIYi16STNVa2Qta2oyYVlHcE1KT0VsTU9zQzJGWDZGRjRod05YNTdIM0tndw?oc=5) `[점수:60]`
 *출처: Los Angeles Chargers | 일자: 2026-12-02*
-- **원제:** A Chargers Social Club Q&A With Susie Spanos
-- ⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.
-
-#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMie0FVX3lxTE9BMU9YUDNnX3lDOVI2Q0pGMjloaVZncklXd2xBUG1WanJCcDIzdmpXcHhzTzJUQ183RXE4RWcxQ29JWG1mTzBuLWxCdm4zc3daZjhlNHc0bkRUbnVpVFFSR0k3VWhobEFlczM5aGM5RjR6S1BERjF0QWJ1bw?oc=5) `[점수:45]`
-*출처: Los Angeles Chargers | 일자: 2026-11-30*
-- **원제:** Los Angeles Chargers Claim Running Back Jaleel McLaughlin
+- **원제:** Los Angeles Chargers at Tampa Bay Buccaneers: Where to Watch, Listen & Live Stream
 - ⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.
 
 #### [Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.](https://news.google.com/rss/articles/CBMifEFVX3lxTE5NZUdkYnJsQWxnVVR1U2txVjQtaHd4ZUppQ18tTW9RRXVxaUFLTW9meG5sVFczbGRHVlF0WE9kNVRDNzRwTFlkREg1Nk9lQTVqLTRsUy1BRHFnVnV2Z01JQzdhMG9XTnY4NTlxV0g4aEFLR2Z3eWFlXzBvX2k?oc=5) `[점수:45]`
@@ -551,13 +576,7 @@
 - **원제:** Los Angeles Chargers Postgame Quotes 11/29
 - ⚡ **핵심 소식**: Jim Harbaugh 감독 및 코칭스태프의 인터뷰로, 팀 문화 쇄신과 선수단 훈련 평가를 전달했습니다.
 
-#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2E4RFFEUE10T2N6UkJRcTZ0Zm9fUTZ4NjJ4OUlfSkFoLWpZVFViRnp2NkNoTFFEbkc4T2tmUWtUYkx0RW1STnVJdW8tYzNYMkhRNUNSSW5KNmVoV3FMR1ZzanI2U3RINnF4RDh1djdpUTFyRFZYbzBkdXJlNk1pMnd3b1Rua1ZHTGdLSDBB?oc=5) `[점수:45]`
-*출처: Yahoo Sports | 일자: 2026-11-21*
-- **원제:** The Los Angeles Chargers continue to refuse to do the right (and smart) thing with Bud Dupree
-- ⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.
-- 🏈 **주요 인물**: Bud Dupree (OLB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.
-
-#### [Chargers 구단 및 Jets 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPR2t2TUZtTDFPMG5FZ3VrOVBoUTV1VWRubFhGZk1IamxQVjlqbUVqODJiX2NNR3RKcG5yT1pHT01pSWIzZVRybG1wekFqVkRueGs3UXp3TUVVRTRVVUZ5VkJuWTNwUHo2RHZFc1Y4THJVWUlwMFk1LV92YTc2eXVTWEdsWQ?oc=5) `[점수:30]`
+#### [Chargers 구단 및 Jets 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPR2t2TUZtTDFPMG5FZ3VrOVBoUTV1VWRubFhGZk1IamxQVjlqbUVqODJiX2NNR3RKcG5yT1pHT01pSWIzZVRybG1wekFqVkRueGs3UXp3TUVVRTRVVUZ5VkJuWTNwUHo2RHZFc1Y4THJVWUlwMFk1LV92YTc2eXVTWEdsWQ?oc=5) `[점수:35]`
 *출처: Yahoo Sports | 일자: 2026-11-23*
 - **원제:** After Further Review: New York Jets-Los Angeles Chargers
 - ⚡ **핵심 소식**: Chargers 구단 및 Jets 관련 최신 뉴스 업데이트입니다.
@@ -568,11 +587,11 @@
 - ⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.
 - 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
 
-#### [Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiygFBVV95cUxNd0x6Q0FwOUVzcVVKbkhxeDN0QUlGaTVYaG13dDJDbmtTLXBvcDlvcndsRnNfdE1CSVFEcnpZX3NfbE9zWkhmendXNDFRWGNRVnpzOHN3UGFWVDdjNDJST21qNkI5aHVaRVZZc3YtUTZLZXA4VzhweWtQalZMTlBFVTRXWGlBUnpVQXJEM0c0eW5ueGNITmgxeDJvZFY1YXFLLVpuMndVbHBfbC1QREd2TURSQXJpMFNhTHNBejdmTGJRLUN6bFpQdWZ3?oc=5) `[점수:30]`
-*출처: New York Jets | 일자: 2026-11-21*
-- **원제:** A Familiar Foe: Brian Duker Prepares for Mike McDaniel's Chargers Offense
-- ⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel, Jets 관련 최신 뉴스 업데이트입니다.
-- 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
+#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2E4RFFEUE10T2N6UkJRcTZ0Zm9fUTZ4NjJ4OUlfSkFoLWpZVFViRnp2NkNoTFFEbkc4T2tmUWtUYkx0RW1STnVJdW8tYzNYMkhRNUNSSW5KNmVoV3FMR1ZzanI2U3RINnF4RDh1djdpUTFyRFZYbzBkdXJlNk1pMnd3b1Rua1ZHTGdLSDBB?oc=5) `[점수:30]`
+*출처: Yahoo Sports | 일자: 2026-11-21*
+- **원제:** The Los Angeles Chargers continue to refuse to do the right (and smart) thing with Bud Dupree
+- ⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.
+- 🏈 **주요 인물**: Bud Dupree (OLB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.
 
 #### [Chargers 구단 및 Jets 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQbzJxaVpJTXB2ZWk3ZmxYVW5JeHY5VUdlVTdzZ3VGaHdtc2Vtdk92OEpyeEdpNGtWWmVjb0lzSm5zTXMwWVVILVJ5SVpnQnE5aXQxakczTXNxYXNtQl9wYmZUNGREZ2Z4R05Vb0czVkVxMkpiazB2eDVSbERZakF0Qkpfb0tfUQ?oc=5) `[점수:25]`
 *출처: New York Jets | 일자: 2026-11-22*
@@ -591,12 +610,6 @@
 - ⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.
 - 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
 
-#### [Chargers 구단 및 Mike McDaniel, Omarion Hampton 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSzFXVkQ5OS1uNG5OamxQZFNsUFJZaUpza0NLNDFPUTgzeWUzZ0FVWUx0OHIyQzlENExlQTlnWnpUaWUxMkxJejJ4NDdDdHhKb3BtNWJWOVBlS3prNEswSEJmQzB5Y0dBUXRjQWxfVm1ocXh6Ynh5aFYwb1dtVEEzUjdqQ3g3aERrMXpLMHZYU0p1bXQta2t0STI0Y1VId2pS?oc=5) `[점수:25]`
-*출처: Sports Illustrated | 일자: 2026-11-18*
-- **원제:** Mike McDaniel's Mistake: Why Omarion Hampton Should Be Chargers' Every-Down Back
-- ⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel, Omarion Hampton 관련 최신 뉴스 업데이트입니다.
-- 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
-
 #### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPTzlycVBwbkp1eEhoYkYtMktZbnJrQ01ueXZmd1Bqa05DZDZjWms3UFRqX3BoSGUtOGlSVnlTZGNGMnJ6aWdxTERGT3YyZ3AteUUydU9QOFczNkVTbllubGxmNkwxdFFhSmtlWDBIZWF5SlpuWUozalVsZTJ0Y3FOc280SzlTNkl1Q3R6RjBYdlJWcXNya3V0a3gtN2hwSnZFTm1ic1dB?oc=5) `[점수:25]`
 *출처: Sports Illustrated | 일자: 2026-11-16*
 - **원제:** Sean Payton Pushes Back on Chargers' Accusations: 'There's No Loophole'
@@ -607,10 +620,17 @@
 - **원제:** 5 Takeaways: Chargers Comeback Attempt Falls Short Against New York
 - ⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.
 
-#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMibEFVX3lxTE1TN0RZOHZ5Rnp2WGU0VGlVVWw5a2IwNXQ4enVGNFFhNURJZC10QndaZGtKcnJiY3AyYVVfU1RZV3pEX3JfaEZaUEl3VlptUDNwcHdFUG9HX2hfRFpybXdYOUZoVWJVTlRhb1VOdw?oc=5) `[점수:15]`
-*출처: Los Angeles Chargers | 일자: 2026-11-21*
-- **원제:** Los Angeles Chargers Activate Trey Pipkins III
-- ⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.
+#### [Chargers 구단 및 Mike McDaniel 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiygFBVV95cUxNd0x6Q0FwOUVzcVVKbkhxeDN0QUlGaTVYaG13dDJDbmtTLXBvcDlvcndsRnNfdE1CSVFEcnpZX3NfbE9zWkhmendXNDFRWGNRVnpzOHN3UGFWVDdjNDJST21qNkI5aHVaRVZZc3YtUTZLZXA4VzhweWtQalZMTlBFVTRXWGlBUnpVQXJEM0c0eW5ueGNITmgxeDJvZFY1YXFLLVpuMndVbHBfbC1QREd2TURSQXJpMFNhTHNBejdmTGJRLUN6bFpQdWZ3?oc=5) `[점수:15]`
+*출처: New York Jets | 일자: 2026-11-21*
+- **원제:** A Familiar Foe: Brian Duker Prepares for Mike McDaniel's Chargers Offense
+- ⚡ **핵심 소식**: Chargers 구단 및 Mike McDaniel, Jets 관련 최신 뉴스 업데이트입니다.
+- 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
+
+#### [Chargers 구단 및 Omarion Hampton 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMipwFBVV95cUxQQzh3TkJNMjlxTVVWdklUWDBHcEVhNTJDWGJIWVA5UWdLelJ6bnpEcUJQWGJLT0JxVG1jdzA3Vm4xUW5qTkRJcFdHa3pjVk5sN1pxUk4xM0hkSTgtR0ROVnhxTjhqX0ZLVTNXNEtqRHVBanFRZ09FMVlkWFBueVk0d3NJTDdJbnFBUlo1S2xxbXljalU2VWw4OVhLcGJ6TWVveGRnU3owbw?oc=5) `[점수:15]`
+*출처: CBS Sports | 일자: 2026-11-20*
+- **원제:** Chargers' Omarion Hampton: Asserted by McDaniel as top RB
+- ⚡ **핵심 소식**: Chargers 구단 및 Omarion Hampton 관련 최신 뉴스 업데이트입니다.
+- 🏈 **공격 전술 관전 포인트**: Mike McDaniel 신임 오펜시브 코디네이터의 전술 안착과 QB Justin Herbert의 플레이메이킹 극대화가 핵심 과제입니다.
 
 #### [Chargers 구단 및 Omarion Hampton 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMigAFBVV95cUxQYkY4YndsM1gwTkVxVUJBX09lWkR1YkNQazlwbGh2WGhtYU1Td2VyaHluOTc0YkdWSXE1eTZ0MjdDRzZ4Vl90WXdPVFctV3hQSzFzdjRXazVmWlowVUExS19tZ3FQVHpCYzBNVFp1Wmp0VlpGT1dCUklpM21nSnRiVQ?oc=5) `[점수:15]`
 *출처: Los Angeles Chargers | 일자: 2026-11-19*
@@ -618,10 +638,10 @@
 - ⚡ **핵심 소식**: Chargers 구단 및 Omarion Hampton 관련 최신 뉴스 업데이트입니다.
 - 🏈 **주요 인물**: Omarion Hampton (RB)의 경기력과 훈련 컨디션이 집중 조명되고 있습니다.
 
-#### [Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPUnd6YVVyMHNBS19fd2lkWHplUXZ1VVBRUWZUOHVPMlY5bVA0d2hYYm4xeGtjdUlnZUZ2ck9HazgyZlhOWkhYTXFySEVQRXJhMXYtR3lySkZMNFFabVROYTdkQnpDa25lbjNvX2lmWkVQX29zeHdhZWlKcVByazZFM05nUVpQZzYzV1YwRFJvSy1FOXVYRTItWg?oc=5) `[점수:10]`
-*출처: Yahoo Sports | 일자: 2026-11-17*
-- **원제:** Chargers veteran abruptly sidelined for throwing coaches under the bus
-- ⚡ **핵심 소식**: Chargers의 최근 경기 결과 및 플레이 하이라이트 분석 소식입니다.
+#### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMibEFVX3lxTE1TN0RZOHZ5Rnp2WGU0VGlVVWw5a2IwNXQ4enVGNFFhNURJZC10QndaZGtKcnJiY3AyYVVfU1RZV3pEX3JfaEZaUEl3VlptUDNwcHdFUG9HX2hfRFpybXdYOUZoVWJVTlRhb1VOdw?oc=5) `[점수:10]`
+*출처: Los Angeles Chargers | 일자: 2026-11-21*
+- **원제:** Los Angeles Chargers Activate Trey Pipkins III
+- ⚡ **핵심 소식**: Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.
 
 #### [Chargers 구단 및 선수단 관련 최신 뉴스 업데이트입니다.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNakVvOFM2WmNibkx2bUc4OWV3bjBKek1Hcmwwc2xHbXM3bFc3VjZkMHZFa2lEbWZFNlpzRlR5MzNDU2ltZmJXUG5ONklGRDQ5dXNmUFoweWJGcHpwUVJ4VVZPM2hjeHpzaTY0S3dMcV9KMks4aHYwVEx1X083MTN3NVppRWVZTUhwa0RVWFlnMnFpNlpRU2p3c2JSbTJVQmwyVEpkMmRtbHo?oc=5) `[점수:10]`
 *출처: DVIDS | 일자: 2026-11-13*
